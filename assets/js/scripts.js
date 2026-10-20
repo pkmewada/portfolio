@@ -86,7 +86,22 @@ $(function () {
             if (entry.isIntersecting) {
 
                 const counter = entry.target;
-                const target = +counter.dataset.target;
+                // data-target can include a suffix or unit (e.g. "39K+", "2.5 Months",
+                // "360°"). Animate its numeric portion and restore the rest afterward.
+                const targetText = counter.dataset.target.trim();
+                const numberMatch = targetText.match(/\d+(?:\.\d+)?/);
+
+                // Text-only targets such as "E-commerce" should be shown as-is.
+                if (!numberMatch) {
+                    counter.classList.add("counter-text");
+                    counter.innerText = targetText;
+                    observer.unobserve(counter);
+                    return;
+                }
+
+                const target = Number(numberMatch[0]);
+                const prefix = targetText.slice(0, numberMatch.index);
+                const suffix = targetText.slice(numberMatch.index + numberMatch[0].length);
 
                 let count = 0;
 
@@ -98,13 +113,13 @@ $(function () {
 
                     if (count < target) {
 
-                        counter.innerText = Math.ceil(count);
+                        counter.innerText = prefix + Math.min(Math.ceil(count), target) + suffix;
 
                         requestAnimationFrame(update);
 
                     } else {
 
-                        counter.innerText = target;
+                        counter.innerText = targetText;
 
                     }
 

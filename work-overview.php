@@ -127,8 +127,8 @@ require_once __DIR__ . '/asset-helpers.php';
                                     <span class="title">CLIENT</span>
 
                                     <div class="author-details">
-                                        <h5>Arora Brothers</h5>
-                                        <span>CEO • Arora Pvt. Ltd.</span>
+                                        <h5>Point 99</h5>
+                                        <span>MBA Prep Coaching</span>
                                     </div>
                                 </div>
 
@@ -136,9 +136,9 @@ require_once __DIR__ . '/asset-helpers.php';
                                     <span class="title">SERVICES</span>
 
                                     <p>
-                                        Branding <br>
-                                        UI / UX Design <br>
-                                        Web Development
+                                        Youtube Management<br>
+                                        Social Media Marketing <br>
+                                        Paid ADs Campaign
                                     </p>
                                 </div>
 
@@ -154,16 +154,12 @@ require_once __DIR__ . '/asset-helpers.php';
                                 </div>
 
                                 <div class="author-about">
-                                    <span class="title">ABOUT</span>
+                                    <span class="title"></span>
 
                                     <p>
-                                        Our journey has been marked by countless successful
-                                        projects that not only achieved but surpassed our
-                                        clients' Our journey has been marked by countless successful
-                                        projectsOur journey has been marked by countless successful
-                                        projectsOur journey has been marked by countless successful
-                                        projectsOur journey has been marked by countless successful
-                                        projects goals.
+                                        Point 99 is an MBA and CAT preparation platform helping aspirants navigate competitive entrance exams. Our focus was to strengthen its YouTube presence through a comprehensive, growth-driven content strategy that improved discoverability, consistency, and audience engagement.<br><br>
+
+                                        We managed the channel end to end, covering content strategy, scripting, YouTube SEO, titles and descriptions, thumbnail design, playlist optimization, live sessions, search rankings, and Shorts editing. We also supported Instagram content to extend the brand’s reach across platforms. This integrated approach helped Point 99 grow from 27K to 39K subscribers in just 2.5 months, with YouTube reach peaking at 2M in a single month.
                                     </p>
                                 </div>
 
@@ -174,23 +170,23 @@ require_once __DIR__ . '/asset-helpers.php';
                         <div class="stats">
 
                             <div class="stat">
-                                <h3 class="counter" data-target="120">0</h3>
-                                <p>Increase in conversions</p>
+                                <h3 class="counter" data-target="39K+">0</h3>
+                                <p>YouTube Subscribers</p>
                             </div>
 
                             <div class="stat">
-                                <h3 class="counter" data-target="80">0</h3>
-                                <p>Average daily signups</p>
+                                <h3 class="counter" data-target="2M+">0</h3>
+                                <p>Peak-Month Reach</p>
                             </div>
 
                             <div class="stat">
-                                <h3 class="counter" data-target="140">0</h3>
-                                <p>Increase in website traffic</p>
+                                <h3 class="counter" data-target="2.5 Months">0</h3>
+                                <p>Growth Period Highlighted</p>
                             </div>
 
                             <div class="stat">
-                                <h3 class="counter" data-target="130">0</h3>
-                                <p>Increase in conversions</p>
+                                <h3 class="counter" data-target="360°">0</h3>
+                                <p>Channel Management</p>
                             </div>
 
                         </div>

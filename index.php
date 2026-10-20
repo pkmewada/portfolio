@@ -318,74 +318,85 @@ include 'header.php'; ?>
                                         data-lag="0">
                                 </a>
                                 <div class="cont mt-20px">
-                                    <div class="mb-10px opacity-7 fs-14 text-uppercase"><span>2024</span><span
-                                            class="ml-15px mr-10px">.</span><span>Design</span></div>
-                                    <h5>Gary Neville's digital presence</h5>
+                                    <div class="mb-10px opacity-7 fs-14 text-uppercase"><span>Youtube Management</span><span
+                                            class="ml-15px mr-10px">.</span><span>Social Media Marketing</span><span
+                                            class="ml-15px mr-10px">.</span><span>Paid ADs Campaign</span></div>
+                                    <h5>Point 99 - MBA Prep Coaching</h5>
                                 </div>
                             </div>
                         </div>
                         <div class="col-lg-6 items" data-ui-animate data-delay="0.2">
                             <div class="item mt-80px">
-                                <a href="work-overview.php" class="fit-img h-500px border-radius-30px o-hidden" style="display: block;">
+                                <a href="work-overview2.php" class="fit-img h-500px border-radius-30px o-hidden" style="display: block;">
                                     <img src="assets/images/4.webp" alt="" class="h-620px" data-speed="0.8"
                                         data-lag="0">
                                 </a>
                                 <div class="cont mt-20px">
-                                    <div class="mb-10px opacity-7 fs-14 text-uppercase"><span>2024</span><span
-                                            class="ml-15px mr-10px">.</span><span>Design</span></div>
-                                    <h5>Furniture designed to the extent</h5>
+                                    <div class="mb-10px opacity-7 fs-14 text-uppercase"><span>Social Media Management</span><span
+                                            class="ml-15px mr-10px">.</span><span>Website Development</span><span
+                                            class="ml-15px mr-10px">.</span><span>Paid ADs Campaign</span></div>
+
+                                    <h5>Little Dolly
+                                        - Kids Wear Manufacturer</h5>
                                 </div>
                             </div>
                         </div>
                         <div class="col-lg-6 items" data-ui-animate data-delay="0.2">
                             <div class="item mt-80px">
-                                <a href="work-overview.php" class="fit-img h-500px border-radius-30px o-hidden" style="display: block;">
+                                <a href="work-overview3.php" class="fit-img h-500px border-radius-30px o-hidden" style="display: block;">
                                     <img src="assets/images/5.webp" alt="" class="h-620px" data-speed="0.8"
                                         data-lag="0">
                                 </a>
                                 <div class="cont mt-20px">
-                                    <div class="mb-10px opacity-7 fs-14 text-uppercase"><span>2024</span><span
-                                            class="ml-15px mr-10px">.</span><span>Design</span></div>
-                                    <h5>Consultancy inspiring environments</h5>
+                                    <div class="mb-10px opacity-7 fs-14 text-uppercase"><span>Social Media Management</span><span
+                                            class="ml-15px mr-10px">.</span><span>Website Development</span><span
+                                            class="ml-15px mr-10px">.</span><span>Paid ADs Campaign</span></div>
+                                    <h5>Ceramic Academy -
+                                        Government Exam Prep</h5>
                                 </div>
                             </div>
                         </div>
                         <div class="col-lg-6 items" data-ui-animate data-delay="0.2">
                             <div class="item mt-80px">
-                                <a href="work-overview.php" class="fit-img h-500px border-radius-30px o-hidden" style="display: block;">
+                                <a href="work-overview4.php" class="fit-img h-500px border-radius-30px o-hidden" style="display: block;">
                                     <img src="assets/images/6.webp" alt="" class="h-620px" data-speed="0.8"
                                         data-lag="0">
                                 </a>
                                 <div class="cont mt-20px">
-                                    <div class="mb-10px opacity-7 fs-14 text-uppercase"><span>2024</span><span
-                                            class="ml-15px mr-10px">.</span><span>Design</span></div>
-                                    <h5>Redefining a leading talent group</h5>
+                                    <div class="mb-10px opacity-7 fs-14 text-uppercase"><span>Social Media Management</span><span
+                                            class="ml-15px mr-10px">.</span><span>Graphic Designing</span></div>
+                                    <h5>MPF Gym -
+                                        Fitness & Wellness</h5>
                                 </div>
                             </div>
                         </div>
                         <div class="col-lg-6 items" data-ui-animate data-delay="0.2">
                             <div class="item mt-80px">
-                                <a href="work-overview.php" class="fit-img h-500px border-radius-30px o-hidden" style="display: block;">
+                                <a href="work-overview5.php" class="fit-img h-500px border-radius-30px o-hidden" style="display: block;">
                                     <img src="assets/images/7.webp" alt="" class="h-620px" data-speed="0.8"
                                         data-lag="0">
                                 </a>
                                 <div class="cont mt-20px">
-                                    <div class="mb-10px opacity-7 fs-14 text-uppercase"><span>2024</span><span
-                                            class="ml-15px mr-10px">.</span><span>Design</span></div>
-                                    <h5>The Art of Digital Storytelling</h5>
+                                    <div class="mb-10px opacity-7 fs-14 text-uppercase"><span>Social Media Management</span><span
+                                            class="ml-15px mr-10px">.</span><span>Website Development</span><span
+                                            class="ml-15px mr-10px">.</span><span>Paid ADs Campaign</span></div>
+                                    <h5>Pylon Jewellery -
+                                        Fashion Accessories</h5>
                                 </div>
                             </div>
                         </div>
                         <div class="col-lg-6 items" data-ui-animate data-delay="0.2">
                             <div class="item mt-80px">
-                                <a href="work-overview.php" class="fit-img h-500px border-radius-30px o-hidden" style="display: block;">
+                                <a href="work-overview6.php" class="fit-img h-500px border-radius-30px o-hidden" style="display: block;">
                                     <img src="assets/images/8.webp" alt="" class="h-620px" data-speed="0.8"
                                         data-lag="0">
                                 </a>
                                 <div class="cont mt-20px">
-                                    <div class="mb-10px opacity-7 fs-14 text-uppercase"><span>2024</span><span
-                                            class="ml-15px mr-10px">.</span><span>Design</span></div>
-                                    <h5>Elevating Visual Narratives</h5>
+                                    <div class="mb-10px opacity-7 fs-14 text-uppercase"><span>Social Media Management</span><span
+                                            class="ml-15px mr-10px">.</span><span>Paid ADs Campaign</span><span
+                                            class="ml-15px mr-10px">.</span><span>Website Development</span></div>
+                                    <h5>Home Rahi -
+                                        Real Estate Technology</h5>
                                 </div>
                             </div>
                         </div>
@@ -470,7 +481,7 @@ include 'header.php'; ?>
                                         <img src="assets/images/portfolio image (2).webp" alt="">
                                     </div>
                                     <div>
-                                       <h4 class="mb-30px">Video Production & Edits</h4>
+                                        <h4 class="mb-30px">Video Production & Edits</h4>
                                         <p>Commercials, brand films, product videos, reels, and social-first content
                                             crafted to engage modern audiences.</p>
                                     </div>
@@ -502,7 +513,7 @@ include 'header.php'; ?>
                                         <img src="assets/images/portfolio image (3).webp" alt="">
                                     </div>
                                     <div>
-                                <h4 class="mb-30px">Websites & Digital Products</h4>
+                                        <h4 class="mb-30px">Websites & Digital Products</h4>
                                         <p>From business websites to custom web platforms, we create digital experiences
                                             that convert and scale.</p>
                                     </div>
