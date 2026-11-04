@@ -570,9 +570,29 @@ include 'header.php'; ?>
 </div>
 </section>
 
+<style>
+    /* Card 1 - Web, Apps & Digital Solutions */
+    .stackCard:nth-child(1) .cont h2 {
+        font-size: 72px !important;
+        line-height: 1.05 !important;
+        letter-spacing: -2px;
+    }
 
+    .stackCard:nth-child(1) .cont h2 a {
+        white-space: nowrap;
+    }
 
+    /* Card 4 - AI Videos & Creative Editing */
+    .stackCard:nth-child(4) .cont h2 {
+        font-size: 72px !important;
+        line-height: 1.05 !important;
+        letter-spacing: -2px;
+    }
 
+    .stackCard:nth-child(4) .cont h2 a {
+        white-space: nowrap;
+    }
+</style>
 
 <!-- ==================== Services ==================== -->
 <section id="services" class="serv-style2">
@@ -587,22 +607,25 @@ include 'header.php'; ?>
                             <div class="col-lg-5">
                                 <div class="cont h-100 v-align-between">
                                     <div>
-                                        <h6 class="mb-15px">001</h6>
+
                                         <h2 class="fs-60">
-                                            <a href="project-details.html">Brand & Positioning</a>
+                                            <a href="project-details.html">Web, Apps & <br> Digital Solutions</a>
                                         </h2>
                                     </div>
                                     <div class="mt-40px">
                                         <p>
-                                            Shape how customers see, trust, and choose your business through
-                                            clear positioning, thoughtful design, and consistent
-                                            communication.
+                                            Build powerful digital experiences and business solutions that simplify operations, improve customer journeys, and help businesses scale.
+
                                         </p>
                                         <div class="tags mt-20px">
-                                            <span>SEO</span>
-                                            <span>Marketing Automation</span>
-                                            <span>Digital Strategy</span>
-                                            <span>Email Marketing</span>
+                                            <span>Website Development</span>
+                                            <span>E-commerce</span>
+                                            <span>CRM & ERP</span>
+                                            <span>Web Applications</span>
+                                            <span>Mobile Apps </span>
+                                            <span>UI/UX Design</span>
+                                            <span>Custom Software</span>
+
                                         </div>
                                     </div>
                                 </div>
@@ -622,20 +645,21 @@ include 'header.php'; ?>
                             <div class="col-lg-5">
                                 <div class="cont h-100 v-align-between">
                                     <div>
-                                        <h6 class="mb-15px">002</h6>
                                         <h2 class="fs-60">
-                                            <a href="project-details.html">Digital Products</a>
+                                            <a href="project-details.html">Social Media <br> Marketing</a>
                                         </h2>
                                     </div>
                                     <div class="mt-40px">
                                         <p>
-                                            From websites and eCommerce to custom platforms, we create
-                                            digital products that support growth—not just launch.
+                                            Build a strong digital presence through strategic content, creative storytelling, and consistent brand communication that connects with your audience.
                                         </p>
                                         <div class="tags mt-20px">
-                                            <span>Brand Identity</span>
+                                            <span>Social Media Management</span>
+                                            <span>Content Strategy</span>
                                             <span>Graphic Design</span>
-                                            <span>Creative Direction</span>
+                                            <span>Reels & Creatives</span>
+                                            <span>Influencer Marketing</span>
+                                            <span>Community Management</span>
                                         </div>
                                     </div>
                                 </div>
@@ -655,21 +679,24 @@ include 'header.php'; ?>
                             <div class="col-lg-5">
                                 <div class="cont h-100 v-align-between">
                                     <div>
-                                        <h6 class="mb-15px">003</h6>
+
                                         <h2 class="fs-60">
-                                            <a href="project-details.html">Marketing & Growth</a>
+                                            <a href="project-details.html">Performance <br> Marketing</a>
                                         </h2>
                                     </div>
                                     <div class="mt-40px">
                                         <p>
-                                            Combine content, advertising, SEO, and strategy to attract
-                                            qualified customers and turn attention into action.
+                                            Turn advertising into measurable growth with data-driven campaigns focused on reaching the right audience, generating quality leads, and driving sales.
 
                                         </p>
                                         <div class="tags mt-20px">
-                                            <span>Mobile App</span>
-                                            <span>Brand Identity</span>
-                                            <span>Digital Strategy</span>
+                                            <span>Meta Ads</span>
+                                            <span>Google Ads</span>
+                                            <span>YouTube Ads</span>
+                                            <span>Lead Generation</span>
+                                            <span>E-commerce Ads</span>
+                                            <span>Retargeting</span>
+                                            <span>Campaign Optimization</span>
                                         </div>
                                     </div>
                                 </div>
@@ -689,23 +716,26 @@ include 'header.php'; ?>
                             <div class="col-lg-5">
                                 <div class="cont h-100 v-align-between">
                                     <div>
-                                        <h6 class="mb-15px">004</h6>
+
                                         <h2 class="fs-60">
                                             <a href="project-details.html">
-                                                AI & Automation
+                                                AI Videos & <br> Creative Editing
                                             </a>
                                         </h2>
                                     </div>
                                     <div class="mt-40px">
                                         <p>
-                                            Automate repetitive work, simplify operations, and build smarter
-                                            workflows that free your team to focus on growth.
+                                            Create scroll-stopping visual experiences using AI-powered production, cinematic storytelling, and professional editing that bring brand ideas to life.
+
                                         </p>
                                         <div class="tags mt-20px">
-                                            <span>SEO</span>
-                                            <span>Marketing Automation</span>
-                                            <span>Digital Strategy</span>
-                                            <span>Email Marketing</span>
+                                            <span>AI Video Generation</span>
+                                            <span>AI Product Videos</span>
+                                            <span>Video Editing</span>
+                                            <span>Reels Production</span>
+                                            <span>Motion Graphics</span>
+                                            <span>Ad Creatives</span>
+                                            <span>Cinematic Videos</span>
                                         </div>
                                     </div>
                                 </div>
