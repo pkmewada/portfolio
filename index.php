@@ -772,9 +772,9 @@ include 'header.php'; ?>
                             <div class="item">
                                 <div class="info d-flex justify-content-between">
                                     <div class="d-flex align-items-center">
-                                        <div class="fit-img  border-radius-50 o-hidden">
-                                            <img src="https://html.aqlova.com/agntix-prv/agntix/assets/img/home-04/avater/avater-1.jpg"
-                                                alt="" />
+                                        <div class="border-radius-50 o-hidden d-flex align-items-center justify-content-center"
+                                            style="width:60px;height:60px;background:#222;color:#fff;font-size:24px;font-weight:600;flex-shrink:0;">
+                                            R
                                         </div>
                                         <div class="ml-30px">
                                             <h6 class="fs-18">Rahul Sharma</h6>
@@ -784,7 +784,7 @@ include 'header.php'; ?>
                                 </div>
                                 <div class="pt-30px mt-30px line-top border-color-transparent-white-light">
                                     <h5 class="testy">
-                                        Working with MQlus has been a great experience. The team is professional, creative and genuinely understands what a business needs. They are always open to ideas, quick with communication and make sure the work is delivered as expected. We've had a smooth experience collaborating with them.
+                                        Working with MQlus has been a great experience. The team is professional, creative and genuinely understands what a business needs. They are always open to ideas and quick with communication, and the work is always delivered as expected.
                                     </h5>
                                 </div>
                             </div>
@@ -793,9 +793,9 @@ include 'header.php'; ?>
                             <div class="item">
                                 <div class="info d-flex justify-content-between">
                                     <div class="d-flex align-items-center">
-                                        <div class="fit-img  border-radius-50 o-hidden">
-                                            <img src="https://html.aqlova.com/agntix-prv/agntix/assets/img/home-04/avater/avater-1.jpg"
-                                                alt="" />
+                                        <div class="border-radius-50 o-hidden d-flex align-items-center justify-content-center"
+                                            style="width:60px;height:60px;background:#222;color:#fff;font-size:24px;font-weight:600;flex-shrink:0;">
+                                            P
                                         </div>
                                         <div class="ml-30px">
                                             <h6 class="fs-18">Priya Verma</h6>
@@ -805,7 +805,7 @@ include 'header.php'; ?>
                                 </div>
                                 <div class="pt-30px mt-30px line-top border-color-transparent-white-light">
                                     <h5 class="testy">
-                                        Our experience with MQlus has been very positive. From the initial discussions to the final execution, the team has been helpful and professional. They communicate clearly, understand the brief and are open to suggestions. It's reassuring to work with a team that takes its responsibilities seriously.
+                                        Our experience with MQlus has been very positive. From the initial discussions to the final execution, the team has been helpful and professional. They communicate clearly, understand the brief and are open to suggestions throughout.
                                     </h5>
                                 </div>
                             </div>
@@ -814,9 +814,9 @@ include 'header.php'; ?>
                             <div class="item">
                                 <div class="info d-flex justify-content-between">
                                     <div class="d-flex align-items-center">
-                                        <div class="fit-img  border-radius-50 o-hidden">
-                                            <img src="https://html.aqlova.com/agntix-prv/agntix/assets/img/home-04/avater/avater-1.jpg"
-                                                alt="" />
+                                        <div class="border-radius-50 o-hidden d-flex align-items-center justify-content-center"
+                                            style="width:60px;height:60px;background:#222;color:#fff;font-size:24px;font-weight:600;flex-shrink:0;">
+                                            A
                                         </div>
                                         <div class="ml-30px">
                                             <h6 class="fs-18">Amit Patel</h6>
@@ -826,7 +826,7 @@ include 'header.php'; ?>
                                 </div>
                                 <div class="pt-30px mt-30px line-top border-color-transparent-white-light">
                                     <h5 class="testy">
-                                        Had a great experience working with MQlus. The team is professional, approachable and easy to coordinate with. They understand the requirements well and make sure everything is handled smoothly. Overall, a really good experience.
+                                        Had a great experience working with MQlus. The team is professional, approachable and easy to coordinate with. They understand the requirements well and make sure everything is handled smoothly from start to finish. Overall, a really good experience.
                                     </h5>
                                 </div>
                             </div>
@@ -835,9 +835,9 @@ include 'header.php'; ?>
                             <div class="item">
                                 <div class="info d-flex justify-content-between">
                                     <div class="d-flex align-items-center">
-                                        <div class="fit-img  border-radius-50 o-hidden">
-                                            <img src="https://html.aqlova.com/agntix-prv/agntix/assets/img/home-04/avater/avater-1.jpg"
-                                                alt="" />
+                                        <div class="border-radius-50 o-hidden d-flex align-items-center justify-content-center"
+                                            style="width:60px;height:60px;background:#222;color:#fff;font-size:24px;font-weight:600;flex-shrink:0;">
+                                            N
                                         </div>
                                         <div class="ml-30px">
                                             <h6 class="fs-18">Neha Gupta</h6>
@@ -847,7 +847,7 @@ include 'header.php'; ?>
                                 </div>
                                 <div class="pt-30px mt-30px line-top border-color-transparent-white-light">
                                     <h5 class="testy">
-                                        MQlus has been great to work with. Their team maintains a good balance between creativity and professionalism, making sure the work is not just visually appealing but also serves its purpose. We particularly appreciate their attention to detail and commitment to quality.
+                                        MQlus has been great to work with. Their team maintains a good balance between creativity and professionalism, making sure the work is not just visually appealing but also serves its purpose. We appreciate their attention to detail and quality.
                                     </h5>
                                 </div>
                             </div>
@@ -856,9 +856,9 @@ include 'header.php'; ?>
                             <div class="item">
                                 <div class="info d-flex justify-content-between">
                                     <div class="d-flex align-items-center">
-                                        <div class="fit-img  border-radius-50 o-hidden">
-                                            <img src="https://html.aqlova.com/agntix-prv/agntix/assets/img/home-04/avater/avater-1.jpg"
-                                                alt="" />
+                                        <div class="border-radius-50 o-hidden d-flex align-items-center justify-content-center"
+                                            style="width:60px;height:60px;background:#222;color:#fff;font-size:24px;font-weight:600;flex-shrink:0;">
+                                            V
                                         </div>
                                         <div class="ml-30px">
                                             <h6 class="fs-18">Vikram Singh</h6>
@@ -868,7 +868,7 @@ include 'header.php'; ?>
                                 </div>
                                 <div class="pt-30px mt-30px line-top border-color-transparent-white-light">
                                     <h5 class="testy">
-                                        MQlus has a team that genuinely understands the value of good ideas and thoughtful execution. We appreciate their creative perspective, attention to detail and willingness to explore different approaches. They have been a valuable team to collaborate with.
+                                        MQlus has a team that genuinely understands the value of good ideas and thoughtful execution. We appreciate their creative perspective, attention to detail and willingness to explore different approaches. A valuable team to collaborate with.
                                     </h5>
                                 </div>
                             </div>
@@ -877,9 +877,9 @@ include 'header.php'; ?>
                             <div class="item">
                                 <div class="info d-flex justify-content-between">
                                     <div class="d-flex align-items-center">
-                                        <div class="fit-img  border-radius-50 o-hidden">
-                                            <img src="https://html.aqlova.com/agntix-prv/agntix/assets/img/home-04/avater/avater-1.jpg"
-                                                alt="" />
+                                        <div class="border-radius-50 o-hidden d-flex align-items-center justify-content-center"
+                                            style="width:60px;height:60px;background:#222;color:#fff;font-size:24px;font-weight:600;flex-shrink:0;">
+                                            A
                                         </div>
                                         <div class="ml-30px">
                                             <h6 class="fs-18">Anjali Mehta</h6>
@@ -889,7 +889,7 @@ include 'header.php'; ?>
                                 </div>
                                 <div class="pt-30px mt-30px line-top border-color-transparent-white-light">
                                     <h5 class="testy">
-                                        MQlus has helped us approach our digital marketing efforts in a more structured way. From strengthening our online presence to exploring new marketing opportunities, their team has been supportive throughout. Their combination of creative thinking, practical suggestions and consistent execution has made the collaboration worthwhile.
+                                        MQlus has helped us approach our digital marketing efforts in a more structured way. From strengthening our online presence to exploring new marketing opportunities, their team has been supportive and consistent throughout the collaboration.
                                     </h5>
                                 </div>
                             </div>
