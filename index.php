@@ -777,20 +777,14 @@ include 'header.php'; ?>
                                                 alt="" />
                                         </div>
                                         <div class="ml-30px">
-                                            <h6 class="fs-18">Carol Buyers</h6>
-                                            <span class="opacity-7 mt-5px">Ceo Founder</span>
+                                            <h6 class="fs-18">Rahul Sharma</h6>
+                                            <span class="opacity-7 mt-5px">Founder</span>
                                         </div>
                                     </div>
                                 </div>
                                 <div class="pt-30px mt-30px line-top border-color-transparent-white-light">
                                     <h5 class="testy">
-                                        "Working with was an outstanding experience. Their
-                                        ability to understand our vision and translate it
-                                        into a clean Lorem ipsum dolor sit amet consectetur adipisicing
-                                        elit. Repellendus veniam omnis quis placeat inventore, itaque
-                                        reiciendis reprehenderit! Reprehenderit, molestiae distinctio?
-                                        Veritatis excepturi esse inventore! Pariatur ipsum dignissimos
-                                        similique aliquid atque?."
+                                        Working with MQlus has been a great experience. The team is professional, creative and genuinely understands what a business needs. They are always open to ideas, quick with communication and make sure the work is delivered as expected. We've had a smooth experience collaborating with them.
                                     </h5>
                                 </div>
                             </div>
@@ -804,19 +798,14 @@ include 'header.php'; ?>
                                                 alt="" />
                                         </div>
                                         <div class="ml-30px">
-                                            <h6 class="fs-18">Carol Buyers</h6>
-                                            <span class="opacity-7 mt-5px">Ceo Founder</span>
+                                            <h6 class="fs-18">Priya Verma</h6>
+                                            <span class="opacity-7 mt-5px">Marketing Head</span>
                                         </div>
                                     </div>
                                 </div>
                                 <div class="pt-30px mt-30px line-top border-color-transparent-white-light">
                                     <h5 class="testy">
-                                        "Working with was an outstanding experience. Their
-                                        ability to understand our vision and translate it
-                                        into a clean Lorem ipsum dolor sit amet consectetur adipisicing
-                                        elit. Reprehenderit magni illum voluptatem possimus facilis,
-                                        architecto deserunt eaque veniam natus molestiae, at libero modi
-                                        fuga commodi itaque! Aperiam, pariatur. Perspiciatis, facere?."
+                                        Our experience with MQlus has been very positive. From the initial discussions to the final execution, the team has been helpful and professional. They communicate clearly, understand the brief and are open to suggestions. It's reassuring to work with a team that takes its responsibilities seriously.
                                     </h5>
                                 </div>
                             </div>
@@ -830,19 +819,14 @@ include 'header.php'; ?>
                                                 alt="" />
                                         </div>
                                         <div class="ml-30px">
-                                            <h6 class="fs-18">Carol Buyers</h6>
-                                            <span class="opacity-7 mt-5px">Ceo Founder</span>
+                                            <h6 class="fs-18">Amit Patel</h6>
+                                            <span class="opacity-7 mt-5px">Director</span>
                                         </div>
                                     </div>
                                 </div>
                                 <div class="pt-30px mt-30px line-top border-color-transparent-white-light">
                                     <h5 class="testy">
-                                        "Working with was an outstanding experience. Their
-                                        ability to understand our vision and translate it
-                                        into a clean Lorem ipsum dolor sit amet consectetur adipisicing
-                                        elit. Rem sunt nisi veniam id, delectus, voluptatum excepturi,
-                                        tenetur omnis accusantium quo doloribus. Quisquam qui recusandae
-                                        amet unde. Quisquam temporibus autem illo!."
+                                        Had a great experience working with MQlus. The team is professional, approachable and easy to coordinate with. They understand the requirements well and make sure everything is handled smoothly. Overall, a really good experience.
                                     </h5>
                                 </div>
                             </div>
@@ -856,20 +840,14 @@ include 'header.php'; ?>
                                                 alt="" />
                                         </div>
                                         <div class="ml-30px">
-                                            <h6 class="fs-18">Carol Buyers</h6>
-                                            <span class="opacity-7 mt-5px">Ceo Founder</span>
+                                            <h6 class="fs-18">Neha Gupta</h6>
+                                            <span class="opacity-7 mt-5px">Creative Head</span>
                                         </div>
                                     </div>
                                 </div>
                                 <div class="pt-30px mt-30px line-top border-color-transparent-white-light">
                                     <h5 class="testy">
-                                        "Working with was an outstanding experience. Their
-                                        ability to understand our vision and translate it
-                                        into a clean Lorem ipsum dolor sit amet consectetur adipisicing
-                                        elit. Repellendus veniam omnis quis placeat inventore, itaque
-                                        reiciendis reprehenderit! Reprehenderit, molestiae distinctio?
-                                        Veritatis excepturi esse inventore! Pariatur ipsum dignissimos
-                                        similique aliquid atque?."
+                                        MQlus has been great to work with. Their team maintains a good balance between creativity and professionalism, making sure the work is not just visually appealing but also serves its purpose. We particularly appreciate their attention to detail and commitment to quality.
                                     </h5>
                                 </div>
                             </div>
@@ -883,19 +861,14 @@ include 'header.php'; ?>
                                                 alt="" />
                                         </div>
                                         <div class="ml-30px">
-                                            <h6 class="fs-18">Carol Buyers</h6>
-                                            <span class="opacity-7 mt-5px">Ceo Founder</span>
+                                            <h6 class="fs-18">Vikram Singh</h6>
+                                            <span class="opacity-7 mt-5px">Business Owner</span>
                                         </div>
                                     </div>
                                 </div>
                                 <div class="pt-30px mt-30px line-top border-color-transparent-white-light">
                                     <h5 class="testy">
-                                        "Working with was an outstanding experience. Their
-                                        ability to understand our vision and translate it
-                                        into a clean Lorem ipsum dolor sit amet consectetur adipisicing
-                                        elit. Reprehenderit magni illum voluptatem possimus facilis,
-                                        architecto deserunt eaque veniam natus molestiae, at libero modi
-                                        fuga commodi itaque! Aperiam, pariatur. Perspiciatis, facere?."
+                                        MQlus has a team that genuinely understands the value of good ideas and thoughtful execution. We appreciate their creative perspective, attention to detail and willingness to explore different approaches. They have been a valuable team to collaborate with.
                                     </h5>
                                 </div>
                             </div>
@@ -909,19 +882,14 @@ include 'header.php'; ?>
                                                 alt="" />
                                         </div>
                                         <div class="ml-30px">
-                                            <h6 class="fs-18">Carol Buyers</h6>
-                                            <span class="opacity-7 mt-5px">Ceo Founder</span>
+                                            <h6 class="fs-18">Anjali Mehta</h6>
+                                            <span class="opacity-7 mt-5px">Co-Founder</span>
                                         </div>
                                     </div>
                                 </div>
                                 <div class="pt-30px mt-30px line-top border-color-transparent-white-light">
                                     <h5 class="testy">
-                                        "Working with was an outstanding experience. Their
-                                        ability to understand our vision and translate it
-                                        into a clean Lorem ipsum dolor sit amet consectetur adipisicing
-                                        elit. Rem sunt nisi veniam id, delectus, voluptatum excepturi,
-                                        tenetur omnis accusantium quo doloribus. Quisquam qui recusandae
-                                        amet unde. Quisquam temporibus autem illo!."
+                                        MQlus has helped us approach our digital marketing efforts in a more structured way. From strengthening our online presence to exploring new marketing opportunities, their team has been supportive throughout. Their combination of creative thinking, practical suggestions and consistent execution has made the collaboration worthwhile.
                                     </h5>
                                 </div>
                             </div>
