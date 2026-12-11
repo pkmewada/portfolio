@@ -1,6 +1,6 @@
 <?php
 header('Cache-Control: no-cache, must-revalidate');
-require_once __DIR__ . '/asset-helpers.php';
+require_once dirname(__DIR__) . '/includes/asset-helpers.php';
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -13,7 +13,7 @@ require_once __DIR__ . '/asset-helpers.php';
     <title>Mqlus — Creative Digital Agency</title>
 
     <!-- Favicon -->
-    <link rel="shortcut icon" href="assets/imgs/favicon.ico">
+    <link rel="shortcut icon" href="assets/images/favicon.ico">
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -56,8 +56,8 @@ require_once __DIR__ . '/asset-helpers.php';
     <!-- ==================== Navbar ==================== -->
     <nav class="navbar navbar-expand-lg">
         <div class="container">
-            <a class="logo" href="index.php">
-                <img src="assets/imgs/logo/logo.webp" alt="Mqlus" class="w-160px">
+            <a class="logo" href="./">
+                <img src="assets/images/logo-logo.webp" alt="Mqlus" class="w-160px">
             </a>
 
             <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
@@ -112,7 +112,7 @@ require_once __DIR__ . '/asset-helpers.php';
 
                             <!-- 30% -->
                             <div class="work-logo">
-                                <img src="assets/imgs/shape1.png" alt="">
+                                <img src="assets/images/shape1.png" alt="">
                             </div>
 
                         </div>
@@ -208,25 +208,25 @@ require_once __DIR__ . '/asset-helpers.php';
                         <div class="work-boxs">
                             <div class="item cursor-pointer">
                                 <div class="w-100">
-                                    <div class="bg-img" data-background="assets/imgs/works/4/1.webp">
+                                    <div class="bg-img" data-background="assets/images/works-4-1.webp">
                                     </div>
                                 </div>
                             </div>
                             <div class="item cursor-pointer">
                                 <div class="w-100">
-                                    <div class="bg-img" data-background="assets/imgs/works/4/2.webp">
+                                    <div class="bg-img" data-background="assets/images/works-4-2.webp">
                                     </div>
                                 </div>
                             </div>
                             <div class="item cursor-pointer">
                                 <div class="w-100">
-                                    <div class="bg-img" data-background="assets/imgs/works/4/3.webp">
+                                    <div class="bg-img" data-background="assets/images/works-4-3.webp">
                                     </div>
                                 </div>
                             </div>
                             <div class="item cursor-pointer">
                                 <div class="w-100">
-                                    <div class="bg-img" data-background="assets/imgs/works/4/4.webp">
+                                    <div class="bg-img" data-background="assets/images/works-4-4.webp">
                                     </div>
                                 </div>
                             </div>
@@ -236,4 +236,4 @@ require_once __DIR__ . '/asset-helpers.php';
 
                 <br><br><br><br>
 
-                <?php include 'footer.php'; ?>
+                <?php include dirname(__DIR__) . '/includes/footer.php'; ?>

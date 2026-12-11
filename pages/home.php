@@ -2,7 +2,7 @@
 
 session_start();
 
-include 'header.php'; ?>
+include dirname(__DIR__) . '/includes/header.php'; ?>
 
 <!-- ==================== Smooth Scroll Wrapper ==================== -->
 <div id="smooth-wrapper">
@@ -52,13 +52,13 @@ include 'header.php'; ?>
                                             <div class="col-sm-6 v-align-between h-100">
                                                 <div class="user-imgs style1 mb-15px">
                                                     <span class="fit-img">
-                                                        <img src="assets/imgs/team/1.png" alt="" />
+                                                        <img src="assets/images/team-1.png" alt="" />
                                                     </span>
                                                     <span class="fit-img bg-light p-5px">
-                                                        <img src="assets/imgs/star.png" alt="" />
+                                                        <img src="assets/images/star.png" alt="" />
                                                     </span>
                                                     <span class="fit-img">
-                                                        <img src="assets/imgs/team/3.png" alt="" />
+                                                        <img src="assets/images/team-3.png" alt="" />
                                                     </span>
                                                 </div>
                                                 <div>
@@ -82,8 +82,8 @@ include 'header.php'; ?>
 
 
 
-            <section class="hero-style3 bg-img" data-background="assets/imgs/hero/4.jpg" data-overlay-dark="5"
-                style="background-image: url(&quot;assets/imgs/hero/4.jpg&quot;); translate: none; rotate: none; scale: none; transform: translate(0px, 0px);">
+            <section class="hero-style3 bg-img" data-background="assets/images/hero/4.jpg" data-overlay-dark="5"
+                style="background-image: url(&quot;assets/images/hero/4.jpg&quot;); translate: none; rotate: none; scale: none; transform: translate(0px, 0px);">
                 <div class="container"
                     style="translate: none; rotate: none; scale: none; opacity: 1; transform: translate(0px, 0px);">
                     <div class="row align-items-end justify-content-between">
@@ -313,7 +313,7 @@ include 'header.php'; ?>
                         </div>
                         <div class="col-lg-6 items" data-ui-animate data-delay="0.2">
                             <div class="item">
-                                <a href="work-overview.php" class="fit-img h-500px border-radius-30px o-hidden" style="display: block;">
+                                <a href="work-overview" class="fit-img h-500px border-radius-30px o-hidden" style="display: block;">
                                     <img src="assets/images/3.webp" alt="" class="h-620px" data-speed="0.8"
                                         data-lag="0">
                                 </a>
@@ -327,7 +327,7 @@ include 'header.php'; ?>
                         </div>
                         <div class="col-lg-6 items" data-ui-animate data-delay="0.2">
                             <div class="item mt-80px">
-                                <a href="work-overview2.php" class="fit-img h-500px border-radius-30px o-hidden" style="display: block;">
+                                <a href="work-overview2" class="fit-img h-500px border-radius-30px o-hidden" style="display: block;">
                                     <img src="assets/images/4.webp" alt="" class="h-620px" data-speed="0.8"
                                         data-lag="0">
                                 </a>
@@ -343,7 +343,7 @@ include 'header.php'; ?>
                         </div>
                         <div class="col-lg-6 items" data-ui-animate data-delay="0.2">
                             <div class="item mt-80px">
-                                <a href="work-overview3.php" class="fit-img h-500px border-radius-30px o-hidden" style="display: block;">
+                                <a href="work-overview3" class="fit-img h-500px border-radius-30px o-hidden" style="display: block;">
                                     <img src="assets/images/5.webp" alt="" class="h-620px" data-speed="0.8"
                                         data-lag="0">
                                 </a>
@@ -358,7 +358,7 @@ include 'header.php'; ?>
                         </div>
                         <div class="col-lg-6 items" data-ui-animate data-delay="0.2">
                             <div class="item mt-80px">
-                                <a href="work-overview4.php" class="fit-img h-500px border-radius-30px o-hidden" style="display: block;">
+                                <a href="work-overview4" class="fit-img h-500px border-radius-30px o-hidden" style="display: block;">
                                     <img src="assets/images/6.webp" alt="" class="h-620px" data-speed="0.8"
                                         data-lag="0">
                                 </a>
@@ -372,7 +372,7 @@ include 'header.php'; ?>
                         </div>
                         <div class="col-lg-6 items" data-ui-animate data-delay="0.2">
                             <div class="item mt-80px">
-                                <a href="work-overview5.php" class="fit-img h-500px border-radius-30px o-hidden" style="display: block;">
+                                <a href="work-overview5" class="fit-img h-500px border-radius-30px o-hidden" style="display: block;">
                                     <img src="assets/images/7.webp" alt="" class="h-620px" data-speed="0.8"
                                         data-lag="0">
                                 </a>
@@ -387,7 +387,7 @@ include 'header.php'; ?>
                         </div>
                         <div class="col-lg-6 items" data-ui-animate data-delay="0.2">
                             <div class="item mt-80px">
-                                <a href="work-overview6.php" class="fit-img h-500px border-radius-30px o-hidden" style="display: block;">
+                                <a href="work-overview6" class="fit-img h-500px border-radius-30px o-hidden" style="display: block;">
                                     <img src="assets/images/8.webp" alt="" class="h-620px" data-speed="0.8"
                                         data-lag="0">
                                 </a>
@@ -476,9 +476,9 @@ include 'header.php'; ?>
                         <div class="col-lg-4 md-mb30" data-ui-animate data-delay="0.4" data-delay="0.4"
                             data-direction="left">
                             <div class="item v-align-between">
-                                <a href="home-services3.php">
+                                <a href="home-services3">
                                     <div class="img">
-                                        <img src="assets/images/portfolio image (2).webp" alt="">
+                                        <img src="assets/images/portfolio-image-2.webp" alt="">
                                     </div>
                                     <div>
                                         <h4 class="mb-30px">Video Production & Edits</h4>
@@ -486,7 +486,7 @@ include 'header.php'; ?>
                                             crafted to engage modern audiences.</p>
                                     </div>
                                     <div>
-                                        <a href="home-services3.php" class="butn-more d-flex align-items-center">
+                                        <a href="home-services3" class="butn-more d-flex align-items-center">
                                             <span class="text-uppercase fs-14 fw-500">Know More</span>
                                             <span class="arrow-icon">
                                                 <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -508,9 +508,9 @@ include 'header.php'; ?>
 
                         <div class="col-lg-4 md-mb30" data-ui-animate data-delay="0.4" data-delay="0.8">
                             <div class="item v-align-between bg-light">
-                                <a href="home-services1.php" class="butn-more d-flex align-items-center">
+                                <a href="home-services1" class="butn-more d-flex align-items-center">
                                     <div class="img">
-                                        <img src="assets/images/portfolio image (3).webp" alt="">
+                                        <img src="assets/images/portfolio-image-3.webp" alt="">
                                     </div>
                                     <div>
                                         <h4 class="mb-30px">Websites & Digital Products</h4>
@@ -538,9 +538,9 @@ include 'header.php'; ?>
                     </div>
                     <div class="col-lg-4" data-ui-animate data-delay="0.4" data-delay="0.6" data-direction="right">
                         <div class="item v-align-between">
-                            <a href="home-services2.php" class="butn-more d-flex align-items-center">
+                            <a href="home-services2" class="butn-more d-flex align-items-center">
                                 <div class="img">
-                                    <img src="assets/images/portfolio image (4).webp" alt="">
+                                    <img src="assets/images/portfolio-image-4.webp" alt="">
                                 </div>
                                 <div>
                                     <h4 class="mb-30px">Performance Marketing</h4>
@@ -632,7 +632,7 @@ include 'header.php'; ?>
                             </div>
                             <div class="col-lg-6 offset-lg-1 p-0 md-hide">
                                 <div class="fit-img h-100">
-                                    <img src="assets/imgs/serv/sr1.png" alt="" />
+                                    <img src="assets/images/serv-sr1.png" alt="" />
                                 </div>
                             </div>
                         </div>
@@ -666,7 +666,7 @@ include 'header.php'; ?>
                             </div>
                             <div class="col-lg-6 offset-lg-1 p-0 md-hide">
                                 <div class="fit-img h-100">
-                                    <img src="assets/imgs/serv/sr4.png" alt="" />
+                                    <img src="assets/images/serv-sr4.png" alt="" />
                                 </div>
                             </div>
                         </div>
@@ -703,7 +703,7 @@ include 'header.php'; ?>
                             </div>
                             <div class="col-lg-6 offset-lg-1 p-0 md-hide">
                                 <div class="fit-img h-100">
-                                    <img src="assets/imgs/serv/sr2.png" alt="" />
+                                    <img src="assets/images/serv-sr2.png" alt="" />
                                 </div>
                             </div>
                         </div>
@@ -742,7 +742,7 @@ include 'header.php'; ?>
                             </div>
                             <div class="col-lg-6 offset-lg-1 p-0 md-hide">
                                 <div class="fit-img h-100">
-                                    <img src="assets/imgs/serv/sr3.png" alt="" />
+                                    <img src="assets/images/serv-sr3.png" alt="" />
                                 </div>
                             </div>
                         </div>
@@ -916,7 +916,7 @@ include 'header.php'; ?>
                             </h6>
 
                             <span>
-                                <img src="assets/imgs/trustpilot.svg" alt="" class="w-100px">
+                                <img src="assets/images/trustpilot.svg" alt="" class="w-100px">
                             </span>
                         </div>
                     </div>
@@ -933,7 +933,7 @@ include 'header.php'; ?>
 
     <div class="fixed-card">
         <span class="pr-10 mr-20px line-right border-color-transparent-white-light">
-            <img src="assets/imgs/global.svg" alt="" class="invert-icon">
+            <img src="assets/images/global.svg" alt="" class="invert-icon">
         </span>
 
         <span>125+ clients <br> worldwide</span>
@@ -945,149 +945,149 @@ include 'header.php'; ?>
 
             <!-- First -->
             <div class="brand-card">
-                <img src="assets/imgs/clients/2.svg" alt="">
+                <img src="assets/images/clients-2.svg" alt="">
             </div>
 
             <div class="brand-card">
-                <img src="assets/imgs/clients/1.svg" alt="">
+                <img src="assets/images/clients-1.svg" alt="">
             </div>
 
             <div class="brand-card">
-                <img src="assets/imgs/clients/3.svg" alt="">
+                <img src="assets/images/clients-3.svg" alt="">
             </div>
 
             <div class="brand-card">
-                <img src="assets/imgs/clients/4.svg" alt="">
+                <img src="assets/images/clients-4.svg" alt="">
             </div>
 
             <!-- Duplicate -->
 
             <div class="brand-card">
-                <img src="assets/imgs/clients/2.svg" alt="">
+                <img src="assets/images/clients-2.svg" alt="">
             </div>
 
             <div class="brand-card">
-                <img src="assets/imgs/clients/1.svg" alt="">
+                <img src="assets/images/clients-1.svg" alt="">
             </div>
 
             <div class="brand-card">
-                <img src="assets/imgs/clients/3.svg" alt="">
+                <img src="assets/images/clients-3.svg" alt="">
             </div>
 
             <div class="brand-card">
-                <img src="assets/imgs/clients/4.svg" alt="">
+                <img src="assets/images/clients-4.svg" alt="">
             </div>
 
             <div class="brand-card">
-                <img src="assets/imgs/clients/2.svg" alt="">
+                <img src="assets/images/clients-2.svg" alt="">
             </div>
 
             <div class="brand-card">
-                <img src="assets/imgs/clients/1.svg" alt="">
+                <img src="assets/images/clients-1.svg" alt="">
             </div>
 
             <div class="brand-card">
-                <img src="assets/imgs/clients/3.svg" alt="">
+                <img src="assets/images/clients-3.svg" alt="">
             </div>
 
             <div class="brand-card">
-                <img src="assets/imgs/clients/4.svg" alt="">
+                <img src="assets/images/clients-4.svg" alt="">
             </div>
 
             <div class="brand-card">
-                <img src="assets/imgs/clients/2.svg" alt="">
+                <img src="assets/images/clients-2.svg" alt="">
             </div>
 
             <div class="brand-card">
-                <img src="assets/imgs/clients/1.svg" alt="">
+                <img src="assets/images/clients-1.svg" alt="">
             </div>
 
             <div class="brand-card">
-                <img src="assets/imgs/clients/3.svg" alt="">
+                <img src="assets/images/clients-3.svg" alt="">
             </div>
 
             <div class="brand-card">
-                <img src="assets/imgs/clients/4.svg" alt="">
+                <img src="assets/images/clients-4.svg" alt="">
             </div>
 
             <div class="brand-card">
-                <img src="assets/imgs/clients/2.svg" alt="">
+                <img src="assets/images/clients-2.svg" alt="">
             </div>
 
             <div class="brand-card">
-                <img src="assets/imgs/clients/1.svg" alt="">
+                <img src="assets/images/clients-1.svg" alt="">
             </div>
 
             <div class="brand-card">
-                <img src="assets/imgs/clients/3.svg" alt="">
+                <img src="assets/images/clients-3.svg" alt="">
             </div>
 
             <div class="brand-card">
-                <img src="assets/imgs/clients/4.svg" alt="">
+                <img src="assets/images/clients-4.svg" alt="">
             </div>
 
             <div class="brand-card">
-                <img src="assets/imgs/clients/2.svg" alt="">
+                <img src="assets/images/clients-2.svg" alt="">
             </div>
 
             <div class="brand-card">
-                <img src="assets/imgs/clients/1.svg" alt="">
+                <img src="assets/images/clients-1.svg" alt="">
             </div>
 
             <div class="brand-card">
-                <img src="assets/imgs/clients/3.svg" alt="">
+                <img src="assets/images/clients-3.svg" alt="">
             </div>
 
             <div class="brand-card">
-                <img src="assets/imgs/clients/4.svg" alt="">
+                <img src="assets/images/clients-4.svg" alt="">
             </div>
 
             <div class="brand-card">
-                <img src="assets/imgs/clients/2.svg" alt="">
+                <img src="assets/images/clients-2.svg" alt="">
             </div>
 
             <div class="brand-card">
-                <img src="assets/imgs/clients/1.svg" alt="">
+                <img src="assets/images/clients-1.svg" alt="">
             </div>
 
             <div class="brand-card">
-                <img src="assets/imgs/clients/3.svg" alt="">
+                <img src="assets/images/clients-3.svg" alt="">
             </div>
 
             <div class="brand-card">
-                <img src="assets/imgs/clients/4.svg" alt="">
+                <img src="assets/images/clients-4.svg" alt="">
             </div>
 
             <div class="brand-card">
-                <img src="assets/imgs/clients/2.svg" alt="">
+                <img src="assets/images/clients-2.svg" alt="">
             </div>
 
             <div class="brand-card">
-                <img src="assets/imgs/clients/1.svg" alt="">
+                <img src="assets/images/clients-1.svg" alt="">
             </div>
 
             <div class="brand-card">
-                <img src="assets/imgs/clients/3.svg" alt="">
+                <img src="assets/images/clients-3.svg" alt="">
             </div>
 
             <div class="brand-card">
-                <img src="assets/imgs/clients/4.svg" alt="">
+                <img src="assets/images/clients-4.svg" alt="">
             </div>
 
             <div class="brand-card">
-                <img src="assets/imgs/clients/2.svg" alt="">
+                <img src="assets/images/clients-2.svg" alt="">
             </div>
 
             <div class="brand-card">
-                <img src="assets/imgs/clients/1.svg" alt="">
+                <img src="assets/images/clients-1.svg" alt="">
             </div>
 
             <div class="brand-card">
-                <img src="assets/imgs/clients/3.svg" alt="">
+                <img src="assets/images/clients-3.svg" alt="">
             </div>
 
             <div class="brand-card">
-                <img src="assets/imgs/clients/4.svg" alt="">
+                <img src="assets/images/clients-4.svg" alt="">
             </div>
 
         </div>
@@ -1098,4 +1098,4 @@ include 'header.php'; ?>
 
 
 
-<?php include 'footer.php'; ?>
+<?php include dirname(__DIR__) . '/includes/footer.php'; ?>

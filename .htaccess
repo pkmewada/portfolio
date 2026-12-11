@@ -1,0 +1,28 @@
+Options -Indexes
+DirectoryIndex index.php
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Detect the folder the site lives in (/ on a live server, /portfolio/ on XAMPP)
+    RewriteCond %{REQUEST_URI}::$1 ^(.*?/)(.*)::\2$
+    RewriteRule ^(.*)$ - [E=BASE:%1]
+
+    # Block direct access to internal folders
+    RewriteRule ^(includes|pages)(/|$) - [F,L]
+
+    # Old URLs: /index.php -> /   and   /page.php -> /page  (301)
+    RewriteCond %{THE_REQUEST} \s[^\s?]*\.php[\s?] [NC]
+    RewriteRule ^index\.php$ %{ENV:BASE} [R=301,L,NC]
+    RewriteCond %{THE_REQUEST} \s[^\s?]*\.php[\s?] [NC]
+    RewriteRule ^(.+)\.php$ %{ENV:BASE}$1 [R=301,L,NC]
+
+    # Strip trailing slash (keeps relative asset paths working)
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^(.+)/$ %{ENV:BASE}$1 [R=301,L]
+
+    # Everything that is not a real file goes to the router
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^ index.php [L]
+</IfModule>

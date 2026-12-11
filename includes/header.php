@@ -13,7 +13,7 @@ require_once __DIR__ . '/asset-helpers.php';
     <title>Mqlus — Creative Digital Agency</title>
 
     <!-- Favicon -->
-    <link rel="shortcut icon" href="assets/imgs/favicon.ico">
+    <link rel="shortcut icon" href="assets/images/favicon.ico">
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -56,8 +56,8 @@ require_once __DIR__ . '/asset-helpers.php';
     <!-- ==================== Navbar ==================== -->
     <nav class="navbar navbar-expand-lg">
         <div class="container">
-            <a class="logo" href="index.php">
-                <img src="assets/imgs/logo/logo.webp" alt="Mqlus" class="w-160px">
+            <a class="logo" href="./">
+                <img src="assets/images/logo-logo.webp" alt="Mqlus" class="w-160px">
             </a>
 
             <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">

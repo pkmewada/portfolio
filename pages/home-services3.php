@@ -15,10 +15,10 @@
     <title>Mqlus — Creative Digital Agency</title>
 
     <!-- favicon icon -->
-    <link rel="shortcut icon" href="assets/imgs/favicon.ico">
-    <link rel="apple-touch-icon" href="assets/imgs/apple-touch-icon.png">
-    <link rel="android-chrome" sizes="192x192" href="assets/imgs/android-chrome-192x192.png">
-    <link rel="favicon" sizes="32x32" href="assets/imgs/favicon-32x32.png">
+    <link rel="shortcut icon" href="assets/images/favicon.ico">
+    <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+    <link rel="android-chrome" sizes="192x192" href="assets/images/android-chrome-192x192.png">
+    <link rel="favicon" sizes="32x32" href="assets/images/favicon-32x32.png">
 
     <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@300..800&display=swap" rel="stylesheet">
@@ -62,7 +62,7 @@
     <nav class="navbar navbar-expand-lg">
         <div class="container">
             <a class="logo" href="#">
-                <img src="assets/imgs/logo/logo.webp" alt="Mqlus" class="w-160px">
+                <img src="assets/images/logo-logo.webp" alt="Mqlus" class="w-160px">
             </a>
 
             <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
@@ -139,7 +139,7 @@
                             <div class="col-lg-3 col-md-6">
                                 <div class="item p-25px border-radius-15px mt-50px">
                                     <div class="fit-img position-relative h-450px o-hidden border-radius-10px mb-20px">
-                                        <img src="assets/imgs/team/1.png" alt="">
+                                        <img src="assets/images/team-1.png" alt="">
                                         
                                     </div>
                                     <div class="info d-flex justify-content-between">
@@ -150,7 +150,7 @@
                             <div class="col-lg-3 col-md-6">
                                 <div class="item p-25px border-radius-15px mt-50px">
                                     <div class="fit-img position-relative h-450px o-hidden border-radius-10px mb-20px">
-                                        <img src="assets/imgs/team/2.png" alt="">
+                                        <img src="assets/images/team-2.png" alt="">
                                         
                                     </div>
                                     <div class="info d-flex justify-content-between">
@@ -161,19 +161,7 @@
                             <div class="col-lg-3 col-md-6">
                                 <div class="item p-25px border-radius-15px mt-50px">
                                     <div class="fit-img position-relative h-450px o-hidden border-radius-10px mb-20px">
-                                        <img src="assets/imgs/team/2.png" alt="">
-                                        
-                                    </div>
-                                    <div class="info d-flex justify-content-between">
-                                        
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="col-lg-3 col-md-6">
-                                <div class="item p-25px border-radius-15px mt-50px">
-                                    <div class="fit-img position-relative h-450px o-hidden border-radius-10px mb-20px">
-                                        <img src="assets/imgs/team/2.png" alt="">
+                                        <img src="assets/images/team-2.png" alt="">
                                         
                                     </div>
                                     <div class="info d-flex justify-content-between">
@@ -185,7 +173,7 @@
                             <div class="col-lg-3 col-md-6">
                                 <div class="item p-25px border-radius-15px mt-50px">
                                     <div class="fit-img position-relative h-450px o-hidden border-radius-10px mb-20px">
-                                        <img src="assets/imgs/team/2.png" alt="">
+                                        <img src="assets/images/team-2.png" alt="">
                                         
                                     </div>
                                     <div class="info d-flex justify-content-between">
@@ -197,7 +185,19 @@
                             <div class="col-lg-3 col-md-6">
                                 <div class="item p-25px border-radius-15px mt-50px">
                                     <div class="fit-img position-relative h-450px o-hidden border-radius-10px mb-20px">
-                                        <img src="assets/imgs/team/2.png" alt="">
+                                        <img src="assets/images/team-2.png" alt="">
+                                        
+                                    </div>
+                                    <div class="info d-flex justify-content-between">
+                                        
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-lg-3 col-md-6">
+                                <div class="item p-25px border-radius-15px mt-50px">
+                                    <div class="fit-img position-relative h-450px o-hidden border-radius-10px mb-20px">
+                                        <img src="assets/images/team-2.png" alt="">
                                         
                                     </div>
                                     <div class="info d-flex justify-content-between">
@@ -208,7 +208,7 @@
                             <div class="col-lg-3 col-md-6">
                                 <div class="item p-25px border-radius-15px mt-50px">
                                     <div class="fit-img position-relative h-450px o-hidden border-radius-10px mb-20px">
-                                        <img src="assets/imgs/team/2.png" alt="">
+                                        <img src="assets/images/team-2.png" alt="">
                                         
                                     </div>
                                     <div class="info d-flex justify-content-between">
@@ -219,7 +219,7 @@
                             <div class="col-lg-3 col-md-6">
                                 <div class="item p-25px border-radius-15px mt-50px">
                                     <div class="fit-img position-relative h-450px o-hidden border-radius-10px mb-20px">
-                                        <img src="assets/imgs/team/3.png" alt="">
+                                        <img src="assets/images/team-3.png" alt="">
                                         
                                     </div>
                                     <div class="info d-flex justify-content-between">
@@ -235,4 +235,4 @@
 
 
 
-                <?php include 'footer.php'; ?>
+                <?php include dirname(__DIR__) . '/includes/footer.php'; ?>

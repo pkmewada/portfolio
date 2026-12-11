@@ -10,7 +10,7 @@
     <title>Mqlus — Creative Digital Agency</title>
 
     <!-- Favicon -->
-    <link rel="shortcut icon" href="assets/imgs/favicon.ico">
+    <link rel="shortcut icon" href="assets/images/favicon.ico">
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -53,8 +53,8 @@
     <!-- ==================== Navbar ==================== -->
     <nav class="navbar navbar-expand-lg">
         <div class="container">
-            <a class="logo" href="index.php">
-                <img src="assets/imgs/logo/logo.webp" alt="Mqlus" class="w-160px">
+            <a class="logo" href="./">
+                <img src="assets/images/logo-logo.webp" alt="Mqlus" class="w-160px">
             </a>
 
             <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
@@ -133,7 +133,7 @@
 
                 <div class="stackCard mb-20px">
                     <div class="item fit-img h-600px border-radius-30px o-hidden position-relative">
-                        <img src="assets/imgs/works/2/1.webp" alt="">
+                        <img src="assets/images/works-2-1.webp" alt="">
                         <div class="tags">
                             <span>Branding</span>
                         </div>
@@ -145,7 +145,7 @@
 
                 <div class="stackCard mb-20px">
                     <div class="item fit-img h-600px border-radius-30px o-hidden position-relative">
-                        <img src="assets/imgs/works/2/11.webp" alt="">
+                        <img src="assets/images/works-2-11.webp" alt="">
                         <div class="tags">
                             <span>UI-UX</span>
                         </div>
@@ -157,7 +157,7 @@
 
                 <div class="stackCard mb-20px">
                     <div class="item fit-img h-600px border-radius-30px o-hidden position-relative">
-                        <img src="assets/imgs/works/2/9.webp" alt="">
+                        <img src="assets/images/works-2-9.webp" alt="">
                         <div class="tags">
                             <span>Development</span>
                         </div>
@@ -169,7 +169,7 @@
 
                 <div class="stackCard mb-20px">
                     <div class="item fit-img h-600px border-radius-30px o-hidden position-relative">
-                        <img src="assets/imgs/works/2/4.webp" alt="">
+                        <img src="assets/images/works-2-4.webp" alt="">
                         <div class="tags">
                             <span>Marketing</span>
                         </div>
@@ -181,7 +181,7 @@
 
                 <div class="stackCard">
                     <div class="item fit-img h-600px border-radius-30px o-hidden position-relative">
-                        <img src="assets/imgs/works/2/3.jpg" alt="">
+                        <img src="assets/images/works-2-3.jpg" alt="">
                         <div class="tags">
                             <span>Marketing</span>
                         </div>
@@ -242,7 +242,7 @@
                                         <div class="d-flex align-items-end justify-content-between">
                                             <div>
                                                 <div class="f-logo w-150px mb-30px">
-                                                    <img src="assets/imgs/logo/logo.webp" alt="" />
+                                                    <img src="assets/images/logo-logo.webp" alt="" />
                                                 </div>
                                                 <p class="fs-14 text-uppercase fw-200">
                                                     We hope to empower user and simplify

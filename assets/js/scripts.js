@@ -56,10 +56,10 @@ $(function () {
         function toggleLocalStorageItem() {
             if (isLight()) {
                 localStorage.removeItem("light-mode");
-                $(".navbar .logo img , footer .logo img").attr("src", "assets/imgs/logo-light.svg");
+                $(".navbar .logo img , footer .logo img").attr("src", "assets/images/logo-light.svg");
             } else {
                 localStorage.setItem("light-mode", "set");
-                $(".navbar .logo img , footer .logo img").attr("src", "assets/imgs/logo-dark.svg");
+                $(".navbar .logo img , footer .logo img").attr("src", "assets/images/logo-dark.svg");
             }
         }
 
@@ -72,7 +72,7 @@ $(function () {
             toggleRootClass();
         });
 
-        $("body.light .navbar .logo img , body.light footer .logo img").attr("src", "assets/imgs/logo-dark.svg");
+        $("body.light .navbar .logo img , body.light footer .logo img").attr("src", "assets/images/logo-dark.svg");
 
     });
 
@@ -181,12 +181,12 @@ $(function () {
         if (bodyScroll > 300) {
 
             navbar.addClass("nav-scroll");
-            logo.attr('src', 'assets/imgs/logo-dark.png');
+            logo.attr('src', 'assets/images/logo-dark.png');
 
         } else {
 
             navbar.removeClass("nav-scroll");
-            logo.attr('src', 'assets/imgs/logo-light.png');
+            logo.attr('src', 'assets/images/logo-light.png');
         }
     });
 

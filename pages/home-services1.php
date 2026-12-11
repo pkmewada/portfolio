@@ -10,7 +10,7 @@
     <title>Mqlus — Creative Digital Agency</title>
 
     <!-- Favicon -->
-    <link rel="shortcut icon" href="assets/imgs/favicon.ico">
+    <link rel="shortcut icon" href="assets/images/favicon.ico">
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -71,8 +71,8 @@
     <!-- ==================== Navbar ==================== -->
     <nav class="navbar navbar-expand-lg">
         <div class="container">
-            <a class="logo" href="index.php">
-                <img src="assets/imgs/logo/logo.webp" alt="Mqlus" class="w-160px">
+            <a class="logo" href="./">
+                <img src="assets/images/logo-logo.webp" alt="Mqlus" class="w-160px">
             </a>
 
             <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
@@ -119,7 +119,7 @@
                             <h4>Digital Marketing</h4>
                         </div>
                         <div class="parallax-img">
-                            <img src="assets/imgs/website-longscreenshot/mqlus.webp" alt="Digital Marketing">
+                            <img src="assets/images/website-longscreenshot-mqlus.webp" alt="Digital Marketing">
                         </div>
                     </a>
                 </div>
@@ -130,7 +130,7 @@
                             <h4>Product Design</h4>
                         </div>
                         <div class="parallax-img">
-                            <img src="assets/imgs/works/2/11.webp" alt="Digital Marketing">
+                            <img src="assets/images/works-2-11.webp" alt="Digital Marketing">
                         </div>
                     </a>
                 </div>
@@ -141,7 +141,7 @@
                             <h4>Online Visibility</h4>
                         </div>
                         <div class="parallax-img">
-                            <img src="assets/imgs/works/2/9.webp" alt="Digital Marketing">
+                            <img src="assets/images/works-2-9.webp" alt="Digital Marketing">
                         </div>
                     </a>
                 </div>
@@ -152,7 +152,7 @@
                             <h4>Small Businesses</h4>
                         </div>
                         <div class="parallax-img">
-                            <img src="assets/imgs/works/2/4.webp" alt="Digital Marketing">
+                            <img src="assets/images/works-2-4.webp" alt="Digital Marketing">
                         </div>
                     </a>
                 </div>
@@ -163,7 +163,7 @@
                             <h4>Mobile App</h4>
                         </div>
                         <div class="parallax-img">
-                            <img src="assets/imgs/works/2/1.webp" alt="Digital Marketing">
+                            <img src="assets/images/works-2-1.webp" alt="Digital Marketing">
                         </div>
                     </a>
                 </div>
@@ -174,7 +174,7 @@
                             <h4>Quality Content</h4>
                         </div>
                         <div class="parallax-img">
-                            <img src="assets/imgs/works/2/6.webp" alt="Digital Marketing">
+                            <img src="assets/images/works-2-6.webp" alt="Digital Marketing">
                         </div>
                     </a>
                 </div>
@@ -185,7 +185,7 @@
                             <h4>Marketing Mistakes</h4>
                         </div>
                         <div class="parallax-img">
-                            <img src="assets/imgs/works/2/7.webp" alt="Digital Marketing">
+                            <img src="assets/images/works-2-7.webp" alt="Digital Marketing">
                         </div>
                     </a>
                 </div>
