@@ -632,7 +632,7 @@ include dirname(__DIR__) . '/includes/header.php'; ?>
                             </div>
                             <div class="col-lg-6 offset-lg-1 p-0 md-hide">
                                 <div class="fit-img h-100">
-                                    <img src="assets/images/serv-sr1.png" alt="" />
+                                    <img src="assets/images/home4.webp" alt="" />
                                 </div>
                             </div>
                         </div>
@@ -666,7 +666,7 @@ include dirname(__DIR__) . '/includes/header.php'; ?>
                             </div>
                             <div class="col-lg-6 offset-lg-1 p-0 md-hide">
                                 <div class="fit-img h-100">
-                                    <img src="assets/images/serv-sr4.png" alt="" />
+                                    <img src="assets/images/home5.webp" alt="" />
                                 </div>
                             </div>
                         </div>
@@ -703,7 +703,7 @@ include dirname(__DIR__) . '/includes/header.php'; ?>
                             </div>
                             <div class="col-lg-6 offset-lg-1 p-0 md-hide">
                                 <div class="fit-img h-100">
-                                    <img src="assets/images/serv-sr2.png" alt="" />
+                                    <img src="assets/images/home3.webp" alt="" />
                                 </div>
                             </div>
                         </div>
