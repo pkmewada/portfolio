@@ -8147,7 +8147,7 @@ body.light .theme-icon .moon {
   left: -80px;
   width: 75%;
   height: 75%;
-  background-image: url(../images/intro-a.webp);
+  background-image: url(../images/home1.webp);
   background-size: contain;
   background-repeat: no-repeat;
   pointer-events: none;
@@ -8165,7 +8165,7 @@ body.light .theme-icon .moon {
   right: 0;
   width: 50%;
   height: 100%;
-  background-image: url(../images/intro-b.webp);
+  background-image: url(../images/home2.webp);
   background-size: cover;
   pointer-events: none;
   z-index: -1;
