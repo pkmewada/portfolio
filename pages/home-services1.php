@@ -113,82 +113,49 @@
         <div class="parallax-sliders">
             <div class="parallax-slider-inner">
                 <div class="parallax-item not-hide-cursor">
-                    <a href="project-details.html">
+                    <a href="https://mintukids.com/">
                         <div class="parallax-content">
                             <span>Branding</span>
                             <h4>Digital Marketing</h4>
                         </div>
                         <div class="parallax-img">
-                            <img src="assets/images/website-longscreenshot-mqlus.webp" alt="Digital Marketing">
+                            <img src="assets/images/mintu.png" alt="Digital Marketing">
                         </div>
                     </a>
                 </div>
                 <div class="parallax-item not-hide-cursor">
-                    <a href="project-details.html">
+                    <a href="https://www.pylonjewellery.com/">
                         <div class="parallax-content">
                             <span>Design</span>
                             <h4>Product Design</h4>
                         </div>
                         <div class="parallax-img">
-                            <img src="assets/images/works-2-11.webp" alt="Digital Marketing">
+                            <img src="assets/images/pylon.webp" alt="Digital Marketing">
                         </div>
                     </a>
                 </div>
                 <div class="parallax-item not-hide-cursor">
-                    <a href="project-details.html">
+                    <a href="https://www.nightfloss.in/">
                         <div class="parallax-content">
                             <span>Online</span>
                             <h4>Online Visibility</h4>
                         </div>
                         <div class="parallax-img">
-                            <img src="assets/images/works-2-9.webp" alt="Digital Marketing">
+                            <img src="assets/images/nightfloss.webp" alt="Digital Marketing">
                         </div>
                     </a>
                 </div>
                 <div class="parallax-item not-hide-cursor">
-                    <a href="project-details.html">
+                    <a href="https://www.udshri.com/">
                         <div class="parallax-content">
                             <span>Business</span>
                             <h4>Small Businesses</h4>
                         </div>
                         <div class="parallax-img">
-                            <img src="assets/images/works-2-4.webp" alt="Digital Marketing">
+                            <img src="assets/images/udshri.webp" alt="Digital Marketing">
                         </div>
                     </a>
-                </div>
-                <div class="parallax-item not-hide-cursor">
-                    <a href="project-details.html">
-                        <div class="parallax-content">
-                            <span>App</span>
-                            <h4>Mobile App</h4>
-                        </div>
-                        <div class="parallax-img">
-                            <img src="assets/images/works-2-1.webp" alt="Digital Marketing">
-                        </div>
-                    </a>
-                </div>
-                <div class="parallax-item not-hide-cursor">
-                    <a href="project-details.html">
-                        <div class="parallax-content">
-                            <span>Quality</span>
-                            <h4>Quality Content</h4>
-                        </div>
-                        <div class="parallax-img">
-                            <img src="assets/images/works-2-6.webp" alt="Digital Marketing">
-                        </div>
-                    </a>
-                </div>
-                <div class="parallax-item not-hide-cursor">
-                    <a href="project-details.html">
-                        <div class="parallax-content">
-                            <span>Marketing</span>
-                            <h4>Marketing Mistakes</h4>
-                        </div>
-                        <div class="parallax-img">
-                            <img src="assets/images/works-2-7.webp" alt="Digital Marketing">
-                        </div>
-                    </a>
-                </div>
+                </div>        
             </div>
         </div>
     </div>
