@@ -155,7 +155,45 @@
                             <img src="assets/images/udshri.webp" alt="Digital Marketing">
                         </div>
                     </a>
-                </div>        
+                </div>    
+                
+                <div class="parallax-item not-hide-cursor">
+                    <a href="https://www.littledolly.com/">
+                        <div class="parallax-content">
+                            <span>Business</span>
+                            <h4>Small Businesses</h4>
+                        </div>
+                        <div class="parallax-img">
+                            <img src="assets/images/littledolly.webp" alt="Digital Marketing">
+                        </div>
+                    </a>
+                </div>   
+
+                <div class="parallax-item not-hide-cursor">
+                    <a href="https://ryzora.co.in/">
+                        <div class="parallax-content">
+                            <span>Business</span>
+                            <h4>Small Businesses</h4>
+                        </div>
+                        <div class="parallax-img">
+                            <img src="assets/images/ryzora.webp" alt="Digital Marketing">
+                        </div>
+                    </a>
+                </div>  
+                
+                <div class="parallax-item not-hide-cursor">
+                    <a href="https://www.utsavpapad.in/">
+                        <div class="parallax-content">
+                            <span>Business</span>
+                            <h4>Small Businesses</h4>
+                        </div>
+                        <div class="parallax-img">
+                            <img src="assets/images/utsav.webp" alt="Digital Marketing">
+                        </div>
+                    </a>
+                </div> 
+
+
             </div>
         </div>
     </div>
