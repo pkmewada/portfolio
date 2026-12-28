@@ -198,39 +198,10 @@ require_once dirname(__DIR__) . '/includes/asset-helpers.php';
 
 
 
-                <!-- ==================== Start Section ==================== -->
+               
 
-                <div class="portfolio-elegant">
-                    <div class="container-xxl">
-                        <div class="work-boxs">
-                            <div class="item cursor-pointer">
-                                <div class="w-100">
-                                    <div class="bg-img" data-background="assets/images/works-4-1.webp">
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="item cursor-pointer">
-                                <div class="w-100">
-                                    <div class="bg-img" data-background="assets/images/works-4-2.webp">
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="item cursor-pointer">
-                                <div class="w-100">
-                                    <div class="bg-img" data-background="assets/images/works-4-3.webp">
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="item cursor-pointer">
-                                <div class="w-100">
-                                    <div class="bg-img" data-background="assets/images/works-4-4.webp">
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+               
 
-                <br><br><br><br>
+               
 
                 <?php include dirname(__DIR__) . '/includes/footer.php'; ?>
