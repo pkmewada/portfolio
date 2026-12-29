@@ -141,13 +141,13 @@
                 </div>    
                 
                 <div class="parallax-item not-hide-cursor">
-                    <a href="https://www.littledolly.com/">
+                    <a href="https://srinathjiscuisine.com/">
                         <div class="parallax-content">
                             <span>Business</span>
                             <h4>Small Businesses</h4>
                         </div>
                         <div class="parallax-img">
-                            <img src="assets/images/littledolly.webp" alt="Digital Marketing">
+                            <img src="assets/images/shrinath.webp" alt="Digital Marketing">
                         </div>
                     </a>
                 </div>   
@@ -165,13 +165,13 @@
                 </div>  
                 
                 <div class="parallax-item not-hide-cursor">
-                    <a href="https://www.utsavpapad.in/">
+                    <a href="https://zivarasalons.in/">
                         <div class="parallax-content">
                             <span>Business</span>
                             <h4>Small Businesses</h4>
                         </div>
                         <div class="parallax-img">
-                            <img src="assets/images/utsav.webp" alt="Digital Marketing">
+                            <img src="assets/images/zivar.webp" alt="Digital Marketing">
                         </div>
                     </a>
                 </div> 
