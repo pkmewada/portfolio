@@ -1,63 +1,46 @@
-(function ($) {
-	"use strict";
+(function () {
+    "use strict";
 
-    if (document.querySelectorAll('.parallax-sliders').length) {
+    const slider = document.querySelector('.parallax-sliders');
+    if (!slider) return;
 
-        let images = [...document.querySelectorAll('.parallax-img')];
-        let slider = document.querySelector('.parallax-sliders');
-        let sliderWidth;
-        let imageWidth;
-        let current = 0;
-        let target = 0;
-        let ease = 0.05;
+    const EASE = 0.05;
+    const PAN_SPEED = 500; // px per second while hovering a card
 
-        window.addEventListener('resize', init);
+    let current = window.scrollY;
 
-        // Dynamically set background images from data-src
-        images.forEach((img) => {
-            let imgSrc = img.getAttribute('data-src');
-            if (imgSrc) {
-                img.style.backgroundImage = `url(${imgSrc})`;
-                console.log(`Image loaded: ${imgSrc}`);
-            } else {
-                console.warn('Missing data-src attribute on:', img);
-            }
-        });
-
-        function lerp(start, end, t) {
-            return start * (1 - t) + end * t;
-        }
-
-        function setTransform(el, transform) {
-            el.style.transform = transform;
-        }
-
-        function init() {
-            sliderWidth = slider.getBoundingClientRect().width;
-            imageWidth = sliderWidth / images.length;
-            document.body.style.height = `${sliderWidth - (window.innerWidth - window.innerHeight)}px`;
-        }
-
-        function animate() {
-            current = parseFloat(lerp(current, target, ease)).toFixed(2);
-            target = window.scrollY;
-            setTransform(slider, `translateX(-${current}px)`);
-            animateImages();
-            requestAnimationFrame(animate);
-        }
-
-        function animateImages() {
-            let ratio = current / imageWidth;
-            let intersectionRatioValue;
-
-            images.forEach((image, idx) => {
-                intersectionRatioValue = ratio - (idx * 0.7);
-                setTransform(image, `translateX(${intersectionRatioValue * 100}px)`);
-            });
-        }
-
-        init();
-        animate();
+    // Page height is set so that vertical scrolling ends exactly at the last card.
+    function updateLayout() {
+        const maxScroll = Math.max(0, slider.offsetWidth - document.documentElement.clientWidth);
+        document.body.style.height = `${maxScroll + window.innerHeight}px`;
     }
 
-})(jQuery);
+    // Distance each screenshot has to travel inside its card to show its bottom.
+    function updatePan(img) {
+        const distance = Math.max(0, img.offsetHeight - img.parentElement.clientHeight);
+        img.style.setProperty('--pan', `${-distance}px`);
+        img.style.setProperty('--pan-time', `${Math.max(2, distance / PAN_SPEED)}s`);
+    }
+
+    // Only the whole row moves, so card size and gaps stay constant.
+    function animate() {
+        current += (window.scrollY - current) * EASE;
+        slider.style.transform = `translate3d(${-current.toFixed(2)}px, 0, 0)`;
+        requestAnimationFrame(animate);
+    }
+
+    const images = slider.querySelectorAll('.parallax-img img');
+
+    images.forEach((img) => {
+        img.addEventListener('load', () => updatePan(img));
+        updatePan(img);
+    });
+
+    window.addEventListener('resize', () => {
+        updateLayout();
+        images.forEach(updatePan);
+    });
+
+    updateLayout();
+    animate();
+})();

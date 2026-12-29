@@ -1,3 +1,4 @@
+<?php require_once __DIR__ . '/../includes/asset-helpers.php'; ?>
 
 <!DOCTYPE html>
 <html lang="en">
@@ -25,25 +26,7 @@
 
     <!-- Plugins & Core Styles -->
     <link rel="stylesheet" href="assets/css/plugins.css">
-     <link rel="stylesheet" href="assets/css/style.css?v=1785396050">
-     
-     
-     <style>
-         .parallax-img{
-                overflow:hidden;
-            }
-            
-            .parallax-img img{
-                width:100%;
-                height:auto;
-                min-height:100%;
-                transition:transform 5s linear;
-            }
-            
-            .parallax-item:hover .parallax-img img{
-                transform:translateY(calc(-100% + 100%));
-            }
-     </style>
+     <link rel="stylesheet" href="<?php echo asset_url('assets/css/style.css'); ?>">
 </head>
 
 <body class="main-bg">
@@ -211,48 +194,7 @@
     <script src="assets/js/gsap.min.js"></script>
     <script src="assets/js/ScrollSmoother.min.js"></script>
     <script src="assets/js/ScrollTrigger.min.js"></script>
-    <script src="assets/js/parallax-slider.js"></script>
-    <script>
-        document.querySelectorAll(".parallax-item").forEach((item) => {
-        const img = item.querySelector(".parallax-img img");
-    
-        if (!img) return;
-    
-        function animateImage() {
-            const wrapperHeight = item.offsetHeight;
-            const imageHeight = img.offsetHeight;
-    
-            let move = imageHeight - wrapperHeight;
-    
-            if (move < 0) move = 0;
-    
-            img.style.transform = `translateX(-50%) translateY(-${move}px)`;
-        }
-    
-        function resetImage() {
-            img.style.transform = "translateX(-50%) translateY(0)";
-        }
-    
-        if (img.complete) {
-            // Image already loaded
-        } else {
-            img.onload = function () {};
-        }
-    
-        item.addEventListener("mouseenter", animateImage);
-        item.addEventListener("mouseleave", resetImage);
-    
-    });
-    
-    
-    window.addEventListener("resize", () => {
-
-        document.querySelectorAll(".parallax-img img").forEach(img => {
-            img.style.transform = "translateX(-50%) translateY(0)";
-        });
-    
-    });
-    </script>
+    <script src="<?php echo asset_url('assets/js/parallax-slider.js'); ?>"></script>
     <!-- custom scripts -->
     <script src="assets/js/scripts.js"></script>
     
