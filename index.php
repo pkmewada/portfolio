@@ -1,20 +1,36 @@
 <?php
 /**
  * Front controller: maps clean URLs (no .php) to files in /pages.
- * Example: /work-overview  ->  pages/work-overview.php
+ * Example: /Performance-marketing  ->  pages/Performance-marketing.php
  */
 
 $routes = [
-    ''               => 'home.php',
-    'work-overview'  => 'work-overview.php',
-    'work-overview2' => 'work-overview2.php',
-    'work-overview3' => 'work-overview3.php',
-    'work-overview4' => 'work-overview4.php',
-    'work-overview5' => 'work-overview5.php',
-    'work-overview6' => 'work-overview6.php',
-    'home-services1' => 'home-services1.php',
-    'home-services2' => 'home-services2.php',
-    'home-services3' => 'home-services3.php',
+    ''                                     => 'home.php',
+    'point-99-mba-prep-coaching'           => 'point-99-mba-prep-coaching.php',
+    'little-dolly-kids-wear-manufacturer'  => 'little-dolly-kids-wear-manufacturer.php',
+    'ceramic-academy-government-exam-prep' => 'ceramic-academy-government-exam-prep.php',
+    'mpf-gym-fitness-and-wellness'           => 'mpf-gym-fitness-and-wellness.php',
+    'pylon-jewellery-fashion-accessories'  => 'pylon-jewellery-fashion-accessories.php',
+    'home-rahi-real-estate-technology'     => 'home-rahi-real-estate-technology.php',
+    'websites-and-digital-products'          => 'websites-and-digital-products.php',
+    'Performance-marketing'                => 'Performance-marketing.php',
+    'Video-production-and-edits'             => 'Video-production-and-edits.php',
+];
+
+// Old URLs, redirected (301) so existing links keep working.
+$redirects = [
+    'work-overview'  => 'point-99-mba-prep-coaching',
+    'work-overview2' => 'little-dolly-kids-wear-manufacturer',
+    'work-overview3' => 'ceramic-academy-government-exam-prep',
+    'work-overview4' => 'mpf-gym-fitness-and-wellness',
+    'work-overview5' => 'pylon-jewellery-fashion-accessories',
+    'work-overview6' => 'home-rahi-real-estate-technology',
+    'home-services1' => 'websites-and-digital-products',
+    'home-services2' => 'Performance-marketing',
+    'home-services3' => 'Video-production-and-edits',
+    'mpf-gym-fitness-&-wellness' => 'mpf-gym-fitness-and-wellness',
+    'websites-&-digital-products' => 'websites-and-digital-products',
+    'video-production-&-edits' => 'Video-production-and-edits',
 ];
 
 // Path of the request relative to this folder (works at / and at /portfolio/).
@@ -26,6 +42,20 @@ if ($basePath !== '' && strpos($path, $basePath) === 0) {
 $route = trim(rawurldecode($path), '/');
 if ($route === 'index.php' || $route === 'index') {
     $route = '';
+}
+
+// Old names, or a new name typed in different upper/lower case, go to the right URL.
+if (!isset($routes[$route])) {
+    $target = $redirects[strtolower($route)] ?? null;
+    foreach (array_keys($routes) as $name) {
+        if ($name !== '' && strcasecmp($name, $route) === 0) {
+            $target = $name;
+        }
+    }
+    if ($target !== null) {
+        header('Location: ' . $basePath . '/' . $target, true, 301);
+        exit;
+    }
 }
 
 if (!isset($routes[$route])) {

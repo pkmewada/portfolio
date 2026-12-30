@@ -313,7 +313,7 @@ include dirname(__DIR__) . '/includes/header.php'; ?>
                         </div>
                         <div class="col-lg-6 items" data-ui-animate data-delay="0.2">
                             <div class="item">
-                                <a href="work-overview" class="fit-img h-500px border-radius-30px o-hidden" style="display: block;">
+                                <a href="point-99-mba-prep-coaching" class="fit-img h-500px border-radius-30px o-hidden" style="display: block;">
                                     <img src="assets/images/3.webp" alt="" class="h-620px" data-speed="0.8"
                                         data-lag="0">
                                 </a>
@@ -327,7 +327,7 @@ include dirname(__DIR__) . '/includes/header.php'; ?>
                         </div>
                         <div class="col-lg-6 items" data-ui-animate data-delay="0.2">
                             <div class="item mt-80px">
-                                <a href="work-overview2" class="fit-img h-500px border-radius-30px o-hidden" style="display: block;">
+                                <a href="little-dolly-kids-wear-manufacturer" class="fit-img h-500px border-radius-30px o-hidden" style="display: block;">
                                     <img src="assets/images/4.webp" alt="" class="h-620px" data-speed="0.8"
                                         data-lag="0">
                                 </a>
@@ -343,7 +343,7 @@ include dirname(__DIR__) . '/includes/header.php'; ?>
                         </div>
                         <div class="col-lg-6 items" data-ui-animate data-delay="0.2">
                             <div class="item mt-80px">
-                                <a href="work-overview3" class="fit-img h-500px border-radius-30px o-hidden" style="display: block;">
+                                <a href="ceramic-academy-government-exam-prep" class="fit-img h-500px border-radius-30px o-hidden" style="display: block;">
                                     <img src="assets/images/5.webp" alt="" class="h-620px" data-speed="0.8"
                                         data-lag="0">
                                 </a>
@@ -358,7 +358,7 @@ include dirname(__DIR__) . '/includes/header.php'; ?>
                         </div>
                         <div class="col-lg-6 items" data-ui-animate data-delay="0.2">
                             <div class="item mt-80px">
-                                <a href="work-overview4" class="fit-img h-500px border-radius-30px o-hidden" style="display: block;">
+                                <a href="mpf-gym-fitness-and-wellness" class="fit-img h-500px border-radius-30px o-hidden" style="display: block;">
                                     <img src="assets/images/6.webp" alt="" class="h-620px" data-speed="0.8"
                                         data-lag="0">
                                 </a>
@@ -372,7 +372,7 @@ include dirname(__DIR__) . '/includes/header.php'; ?>
                         </div>
                         <div class="col-lg-6 items" data-ui-animate data-delay="0.2">
                             <div class="item mt-80px">
-                                <a href="work-overview5" class="fit-img h-500px border-radius-30px o-hidden" style="display: block;">
+                                <a href="pylon-jewellery-fashion-accessories" class="fit-img h-500px border-radius-30px o-hidden" style="display: block;">
                                     <img src="assets/images/7.webp" alt="" class="h-620px" data-speed="0.8"
                                         data-lag="0">
                                 </a>
@@ -387,7 +387,7 @@ include dirname(__DIR__) . '/includes/header.php'; ?>
                         </div>
                         <div class="col-lg-6 items" data-ui-animate data-delay="0.2">
                             <div class="item mt-80px">
-                                <a href="work-overview6" class="fit-img h-500px border-radius-30px o-hidden" style="display: block;">
+                                <a href="home-rahi-real-estate-technology" class="fit-img h-500px border-radius-30px o-hidden" style="display: block;">
                                     <img src="assets/images/8.webp" alt="" class="h-620px" data-speed="0.8"
                                         data-lag="0">
                                 </a>
@@ -476,7 +476,7 @@ include dirname(__DIR__) . '/includes/header.php'; ?>
                         <div class="col-lg-4 md-mb30" data-ui-animate data-delay="0.4" data-delay="0.4"
                             data-direction="left">
                             <div class="item v-align-between">
-                                <a href="home-services3">
+                                <a href="Video-production-and-edits">
                                     <div class="img">
                                         <img src="assets/images/portfolio-image-2.webp" alt="">
                                     </div>
@@ -486,7 +486,7 @@ include dirname(__DIR__) . '/includes/header.php'; ?>
                                             crafted to engage modern audiences.</p>
                                     </div>
                                     <div>
-                                        <a href="home-services3" class="butn-more d-flex align-items-center">
+                                        <a href="Video-production-and-edits" class="butn-more d-flex align-items-center">
                                             <span class="text-uppercase fs-14 fw-500">Know More</span>
                                             <span class="arrow-icon">
                                                 <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -508,7 +508,7 @@ include dirname(__DIR__) . '/includes/header.php'; ?>
 
                         <div class="col-lg-4 md-mb30" data-ui-animate data-delay="0.4" data-delay="0.8">
                             <div class="item v-align-between bg-light">
-                                <a href="home-services1" class="butn-more d-flex align-items-center">
+                                <a href="websites-and-digital-products" class="butn-more d-flex align-items-center">
                                     <div class="img">
                                         <img src="assets/images/portfolio-image-3.webp" alt="">
                                     </div>
@@ -538,7 +538,7 @@ include dirname(__DIR__) . '/includes/header.php'; ?>
                     </div>
                     <div class="col-lg-4" data-ui-animate data-delay="0.4" data-delay="0.6" data-direction="right">
                         <div class="item v-align-between">
-                            <a href="home-services2" class="butn-more d-flex align-items-center">
+                            <a href="Performance-marketing" class="butn-more d-flex align-items-center">
                                 <div class="img">
                                     <img src="assets/images/portfolio-image-4.webp" alt="">
                                 </div>
