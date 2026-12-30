@@ -12225,6 +12225,22 @@ footer .subscribe p a {
   margin-top: 8px;
 }
 
+/* Screenshot fills the full card width; max-width only kicks in on very short screens */
+@media (min-width: 768px) {
+  .portfolio-style3.campaign-works .item {
+    height: auto !important;
+    max-width: calc((100vh - 100px) * 2.3);
+    margin: 0 auto;
+  }
+
+  .portfolio-style3.campaign-works .item img {
+    flex: none;
+    height: auto;
+    aspect-ratio: 2.3;
+    object-fit: cover;
+  }
+}
+
 @media (max-width: 767px) {
   .portfolio-style3.campaign-works .item {
     height: auto !important;
