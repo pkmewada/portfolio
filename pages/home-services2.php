@@ -106,13 +106,12 @@
                         <div class="row">
                             <div class="col-lg-2">
                                 <div class="pt-15px">
-                                    <span class="butn-bord-sm mb-15px">Portfolio</span>
+                                    <span class="butn-bord-sm mb-15px">Works</span>
                                 </div>
                             </div>
                             <div class="col-lg-10">
                                 <div>
-                                    <h1 class="fs-80 text-uppercase"><span class="opacity-7 d-inline">Reach
-                                            our</span> <br> featured works</h1>
+                                    <h1 class="fs-80 text-uppercase"><span class="opacity-7 d-inline">Performance</span> <br> Marketing</h1>
                                 </div>
                             </div>
                         </div>
@@ -124,7 +123,7 @@
 
 
                 <!-- ==================== Start Works ==================== -->
-                <section id="portfolio" class="portfolio-style3">
+                <section id="portfolio" class="portfolio-style3 campaign-works">
                     <!-- ==================== Works ==================== -->
 
                     <div class="container">
@@ -133,60 +132,65 @@
 
                                 <div class="stackCard mb-20px">
                                     <div class="item fit-img h-600px border-radius-30px o-hidden position-relative">
-                                        <img src="assets/images/1.jpg" alt="">
+                                        <img src="assets/images/1.jpg" alt="Kids Fashion Brand - ad campaign results">
                                         <div class="tags">
-                                            <span>Branding</span>
+                                            <span>Meta Ads · Sales</span>
                                         </div>
                                         <div class="text w-100 text-align-center">
-                                            <h2><a href="project-details.html">Gary Neville's</a></h2>
+                                            <h2>Kids Fashion Brand</h2>
+                                            <p>Purchase campaigns and festive Instagram posts that turn reach into orders.</p>
                                         </div>
                                     </div>
                                 </div>
 
                                 <div class="stackCard mb-20px">
                                     <div class="item fit-img h-600px border-radius-30px o-hidden position-relative">
-                                        <img src="assets/images/2.jpg" alt="">
+                                        <img class="bg-navy" src="assets/images/2.jpg" alt="Real Estate Project - ad campaign results">
                                         <div class="tags">
-                                            <span>UI-UX</span>
+                                            <span>Lead Generation</span>
                                         </div>
                                         <div class="text w-100 text-align-center">
-                                            <h2><a href="project-details.html">Visual Narratives</a></h2>
+                                            <h2>Real Estate Project</h2>
+                                            <p>Apartment leads, brochure downloads and remarketing to site visitors.</p>
                                         </div>
                                     </div>
                                 </div>
 
                                 <div class="stackCard mb-20px">
                                     <div class="item fit-img h-600px border-radius-30px o-hidden position-relative">
-                                        <img src="assets/images/3.jpg" alt="">
+                                        <img src="assets/images/3.jpg" alt="Winter Collection Launch - ad campaign results">
                                         <div class="tags">
-                                            <span>Development</span>
+                                            <span>E-commerce Sales</span>
                                         </div>
                                         <div class="text w-100 text-align-center">
-                                            <h2><a href="project-details.html">Consultancy Inspiring</a></h2>
+                                            <h2>Winter Collection Launch</h2>
+                                            <p>Catalog, conversion and remarketing ads working together to drive purchases.</p>
                                         </div>
                                     </div>
                                 </div>
 
                                 <div class="stackCard mb-20px">
                                     <div class="item fit-img h-600px border-radius-30px o-hidden position-relative">
-                                        <img src="assets/images/4.jpg" alt="">
+                                        <img class="bg-navy" src="assets/images/4.jpg" alt="Gym Memberships, Indore - ad campaign results">
                                         <div class="tags">
-                                            <span>Marketing</span>
+                                            <span>Local Lead Gen</span>
                                         </div>
                                         <div class="text w-100 text-align-center">
-                                            <h2><a href="project-details.html">Furniture Designed</a></h2>
+                                            <h2>Gym Memberships, Indore</h2>
+                                            <p>Local lead ads for memberships, weight loss and strength programs.</p>
                                         </div>
                                     </div>
                                 </div>
 
                                 <div class="stackCard">
                                     <div class="item fit-img h-600px border-radius-30px o-hidden position-relative">
-                                        <img src="assets/images/5.jpg" alt="">
+                                        <img src="assets/images/5.jpg" alt="Distributor &amp; Wholesale Network - ad campaign results">
                                         <div class="tags">
-                                            <span>Marketing</span>
+                                            <span>B2B Lead Gen</span>
                                         </div>
                                         <div class="text w-100 text-align-center">
-                                            <h2><a href="project-details.html">Furniture Designed</a></h2>
+                                            <h2>Distributor &amp; Wholesale Network</h2>
+                                            <p>Enquiry campaigns to reach distributors, wholesalers and retailers.</p>
                                         </div>
                                     </div>
                                 </div>

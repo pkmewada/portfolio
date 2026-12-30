@@ -12174,6 +12174,72 @@ footer .subscribe p a {
   left: 0;
 }
 
+/* Campaign screenshots: whole image on top, text in a strip below it */
+.portfolio-style3.campaign-works .item {
+  display: flex;
+  flex-direction: column;
+  background: #1c1c1c;
+}
+
+.portfolio-style3.campaign-works .item::after {
+  display: none;
+}
+
+.portfolio-style3.campaign-works .item img {
+  flex: 1 1 0;
+  min-height: 0;
+  width: 100%;
+  object-fit: contain;
+  background: #00dbe7;
+}
+
+.portfolio-style3.campaign-works .item img.bg-navy {
+  background: #001034;
+}
+
+.portfolio-style3.campaign-works .item .tags,
+.portfolio-style3.campaign-works .item .text {
+  position: static;
+  text-align: center;
+}
+
+.portfolio-style3.campaign-works .item .tags {
+  padding-top: 24px;
+}
+
+.portfolio-style3.campaign-works .item .tags span {
+  display: inline-block;
+  padding: 6px 16px;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.portfolio-style3.campaign-works .item .text {
+  padding: 12px 25px 24px;
+}
+
+.portfolio-style3.campaign-works .item .text h2 {
+  font-size: 32px;
+}
+
+.portfolio-style3.campaign-works .item .text p {
+  margin-top: 8px;
+}
+
+@media (max-width: 767px) {
+  .portfolio-style3.campaign-works .item {
+    height: auto !important;
+  }
+
+  .portfolio-style3.campaign-works .item img {
+    flex: none;
+    height: auto;
+  }
+
+  .portfolio-style3.campaign-works .item .text h2 {
+    font-size: 24px;
+  }
+}
+
 .portfolio-crev .work-boxs {
   display: flex;
 }
