@@ -61,7 +61,7 @@
     <!-- ==================== Navbar ==================== -->
     <nav class="navbar navbar-expand-lg">
         <div class="container">
-            <a class="logo" href="#">
+            <a class="logo" href="./">
                 <img src="assets/images/logo-logo.webp" alt="Mqlus" class="w-160px">
             </a>
 
@@ -118,13 +118,12 @@
                         <div class="sec-head bord mb-30px">
                             <div class="row">
                                 <div class="col-lg-3">
-                                    <h6 class="text-uppercase">Our Team</h6>
+                                    <h6 class="text-uppercase">Our Work</h6>
                                 </div>
                                 <div class="col-lg-6">
                                     <div>
-                                        <h2 class="fs-60 text-uppercase"><span class="opacity-7 d-inline">Meet
-                                                our</span>
-                                            <br> team behind the work.
+                                        <h2 class="fs-60 text-uppercase"><span class="opacity-7 d-inline">Video Production</span>
+                                            <br> &amp; Edits
                                         </h2>
                                     </div>
                                 </div>
@@ -136,97 +135,23 @@
                             </div>
                         </div>
                         <div class="row justify-content-center">
-                            <div class="col-lg-3 col-md-6">
-                                <div class="item p-25px border-radius-15px mt-50px">
-                                    <div class="fit-img position-relative h-450px o-hidden border-radius-10px mb-20px">
-                                        <img src="assets/images/team-1.png" alt="">
-                                        
-                                    </div>
-                                    <div class="info d-flex justify-content-between">
-                                        
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-lg-3 col-md-6">
-                                <div class="item p-25px border-radius-15px mt-50px">
-                                    <div class="fit-img position-relative h-450px o-hidden border-radius-10px mb-20px">
-                                        <img src="assets/images/team-2.png" alt="">
-                                        
-                                    </div>
-                                    <div class="info d-flex justify-content-between">
-                                        
+                            <?php
+                            // One card per video in assets/vedio
+                            $videos = array_map('basename', glob(dirname(__DIR__) . '/assets/vedio/*.mp4'));
+                            natsort($videos);
+                            foreach ($videos as $video): ?>
+                                <div class="col-lg-3 col-md-6">
+                                    <div class="item reel-card p-25px border-radius-15px mt-50px">
+                                        <div class="fit-img position-relative h-450px o-hidden border-radius-10px mb-20px">
+                                            <video src="assets/vedio/<?php echo rawurlencode($video); ?>" muted loop playsinline preload="metadata"></video>
+                                            <button type="button" class="video-sound" aria-label="Toggle sound">
+                                                <i class="fas fa-volume-mute"></i>
+                                                <i class="fas fa-volume-up"></i>
+                                            </button>
+                                        </div>
                                     </div>
                                 </div>
-                            </div>
-                            <div class="col-lg-3 col-md-6">
-                                <div class="item p-25px border-radius-15px mt-50px">
-                                    <div class="fit-img position-relative h-450px o-hidden border-radius-10px mb-20px">
-                                        <img src="assets/images/team-2.png" alt="">
-                                        
-                                    </div>
-                                    <div class="info d-flex justify-content-between">
-                                        
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="col-lg-3 col-md-6">
-                                <div class="item p-25px border-radius-15px mt-50px">
-                                    <div class="fit-img position-relative h-450px o-hidden border-radius-10px mb-20px">
-                                        <img src="assets/images/team-2.png" alt="">
-                                        
-                                    </div>
-                                    <div class="info d-flex justify-content-between">
-                                        
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="col-lg-3 col-md-6">
-                                <div class="item p-25px border-radius-15px mt-50px">
-                                    <div class="fit-img position-relative h-450px o-hidden border-radius-10px mb-20px">
-                                        <img src="assets/images/team-2.png" alt="">
-                                        
-                                    </div>
-                                    <div class="info d-flex justify-content-between">
-                                        
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="col-lg-3 col-md-6">
-                                <div class="item p-25px border-radius-15px mt-50px">
-                                    <div class="fit-img position-relative h-450px o-hidden border-radius-10px mb-20px">
-                                        <img src="assets/images/team-2.png" alt="">
-                                        
-                                    </div>
-                                    <div class="info d-flex justify-content-between">
-                                        
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-lg-3 col-md-6">
-                                <div class="item p-25px border-radius-15px mt-50px">
-                                    <div class="fit-img position-relative h-450px o-hidden border-radius-10px mb-20px">
-                                        <img src="assets/images/team-2.png" alt="">
-                                        
-                                    </div>
-                                    <div class="info d-flex justify-content-between">
-                                        
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-lg-3 col-md-6">
-                                <div class="item p-25px border-radius-15px mt-50px">
-                                    <div class="fit-img position-relative h-450px o-hidden border-radius-10px mb-20px">
-                                        <img src="assets/images/team-3.png" alt="">
-                                        
-                                    </div>
-                                    <div class="info d-flex justify-content-between">
-                                        
-                                    </div>
-                                </div>
-                            </div>
+                            <?php endforeach; ?>
                         </div>
                     </div>
                 </section>
@@ -234,5 +159,8 @@
                 <!-- ==================== End section ==================== -->
 
 
+
+                <?php require_once dirname(__DIR__) . '/includes/asset-helpers.php'; ?>
+                <script src="<?php echo asset_url('assets/js/video-cards.js'); ?>" defer></script>
 
                 <?php include dirname(__DIR__) . '/includes/footer.php'; ?>

@@ -13166,6 +13166,36 @@ body.parallax-slider-page {
   border-color: #fff;
 }
 
+.reel-card video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.reel-card .video-sound {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  width: 38px;
+  height: 38px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.55);
+  color: #fff;
+  font-size: 14px;
+}
+
+.reel-card .fa-volume-up,
+.reel-card.sound-on .fa-volume-mute {
+  display: none;
+}
+
+.reel-card.sound-on .fa-volume-up {
+  display: inline-block;
+}
+
 .team-style1 .item .social-icon-circle {
   position: absolute;
   bottom: 15px;
