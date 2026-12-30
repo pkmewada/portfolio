@@ -13166,6 +13166,16 @@ body.parallax-slider-page {
   border-color: #fff;
 }
 
+/* Instagram reel size: full 9:16 video, slightly wider than the old card */
+.team-style1 .reel-card {
+  padding: 12px !important;
+}
+
+.team-style1 .reel-card .fit-img {
+  aspect-ratio: 9 / 16;
+  margin-bottom: 0 !important;
+}
+
 .reel-card video {
   display: block;
   width: 100%;
