@@ -15332,3 +15332,324 @@ body.light footer .main-color {
   object-fit: contain;
   object-position: center;
 }
+
+/* =====================================================================
+   PHONE ONLY (up to 767px) - desktop and tablet are not affected
+===================================================================== */
+@media (max-width: 767px) {
+
+  /* ---------- Navbar ---------- */
+  .navbar,
+  .navbar.nav-scroll {
+    left: 0;
+    padding: 10px 0;
+  }
+
+  .navbar.nav-scroll {
+    background: #161616;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  }
+
+  .navbar .container {
+    display: flex;
+    align-items: center;
+    padding: 0 20px !important;
+  }
+
+  .navbar .logo {
+    order: 1;
+    max-width: 90px !important;
+    margin: 0 auto 0 0;
+  }
+
+  .navbar .container > .butn-arrow {
+    order: 2;
+    padding: 4px 4px 4px 14px;
+  }
+
+  .navbar .container > .butn-arrow .fs-14 {
+    font-size: 12px !important;
+  }
+
+  .navbar .container > .butn-arrow .arrow-icon {
+    width: 32px;
+    height: 32px;
+    line-height: 32px;
+    margin-left: 10px;
+  }
+
+  .navbar .container > .butn-arrow .arrow-icon svg {
+    width: 26px;
+  }
+
+  .navbar .navbar-toggler {
+    order: 3;
+    margin: 0 0 0 10px;
+    padding: 8px 4px 8px 8px;
+  }
+
+  /* Inner pages have no menu links, so there is nothing to open */
+  .navbar:not(:has(.nav-link)) .navbar-toggler {
+    display: none;
+  }
+
+  .navbar .navbar-collapse {
+    order: 4;
+    flex: 0 0 100%;
+    margin-top: 12px;
+    border: 0;
+    border-radius: 15px;
+    background: #1c1c1c;
+  }
+
+  .navbar .navbar-nav {
+    margin: 0;
+    padding-bottom: 12px;
+    background: transparent;
+  }
+
+  /* ---------- Even spacing between sections ---------- */
+  section.portfolio-style2,
+  section.serv-style2,
+  section.serv-style4,
+  section.testim-style3,
+  section.hero-style3 {
+    padding-top: 45px !important;
+    padding-bottom: 45px !important;
+  }
+
+  .hero-style3 .main-marq {
+    margin-top: 40px !important;
+  }
+
+  .pg-hero .row.mb-80px {
+    margin-bottom: 20px !important;
+  }
+
+  .testim-style3 .team-intro {
+    margin-top: 12px;
+  }
+
+  /* Must match the 30px gap the slider calculates with; at 15px every slide
+     drifted further sideways and the review text was cut */
+  .testim-style3 .swiper-slide {
+    margin-right: 30px !important;
+  }
+
+  /* ---------- Home: top cards ---------- */
+  .user-imgs .fit-img:has(img[src$="star.png"]) {
+    display: none; /* image file is missing */
+  }
+
+  /* Text on top, robot hand below it, so they never overlap */
+  .intro-style3 .box-bgimg {
+    padding: 28px;
+  }
+
+  .intro-style3 .box-bgimg .v-align-between {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 6px;
+  }
+
+  .intro-style3 .box-bgimg:after {
+    top: auto;
+    bottom: 0;
+    width: 50%;
+    height: 48%;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: right bottom;
+  }
+
+  /* ---------- Home: projects ---------- */
+  #portfolio.portfolio-style2 .sec-head {
+    margin-bottom: 35px !important;
+  }
+
+  #portfolio.portfolio-style2 .item {
+    margin-top: 0 !important;
+    margin-bottom: 45px !important;
+  }
+
+  #portfolio.portfolio-style2 .item .fit-img {
+    height: auto !important;
+    aspect-ratio: 5000 / 3906;
+    border-radius: 18px !important;
+  }
+
+  #portfolio.portfolio-style2 .item .fit-img img {
+    height: 100% !important;
+    transform: none !important;
+  }
+
+  #portfolio.portfolio-style2 .item .cont {
+    margin-top: 16px !important;
+  }
+
+  #portfolio.portfolio-style2 .items > .mt-80px:not(.item) {
+    margin-top: 0 !important;
+    text-align: center;
+  }
+
+  /* ---------- Home: service cards ---------- */
+  .serv-style4 .sec-head {
+    margin-bottom: 35px !important;
+  }
+
+  .serv-style4 .item {
+    min-height: 420px;
+    padding: 40px 28px;
+  }
+
+  .serv-style4 .item .img {
+    height: 42%;
+  }
+
+  #services .stackCard .item {
+    min-height: 0;
+    padding: 28px 22px !important;
+    margin-bottom: 0;
+  }
+
+  #services .stackCard .item > div {
+    padding: 0 !important;
+  }
+
+  #services .stackCard .cont {
+    padding: 0 !important;
+  }
+
+  #services .stackCard .cont h2 {
+    font-size: clamp(25px, 7.6vw, 32px) !important;
+    line-height: 1.15 !important;
+    letter-spacing: -0.5px;
+  }
+
+  #services .stackCard .cont h2 a {
+    white-space: normal;
+  }
+
+  #services .stackCard .cont .mt-40px {
+    margin-top: 18px !important;
+  }
+
+  #services .stackCard .cont .tags span {
+    display: inline-block;
+    padding: 6px 13px;
+    font-size: 12px;
+    margin: 3px 1px;
+  }
+
+  #services .stackCard .fit-img {
+    height: 180px !important;
+  }
+
+  /* ---------- Home: client logos ---------- */
+  .brand-style1 {
+    padding: 40px 0;
+  }
+
+  .fixed-card {
+    position: static;
+    transform: none;
+    width: 100%;
+    height: auto;
+    margin-bottom: 24px;
+    background: transparent;
+  }
+
+  .fixed-card img {
+    width: 34px;
+  }
+
+  .fixed-card span {
+    font-size: 15px;
+  }
+
+  /* ---------- Client pages: results ---------- */
+  .work-overview .middle {
+    margin-bottom: 24px;
+  }
+
+  .work-overview .author-about .title:empty {
+    display: none;
+  }
+
+  .work-overview .stats {
+    grid-template-columns: 1fr 1fr;
+    gap: 30px 18px;
+    padding-top: 36px;
+  }
+
+  .work-overview .stat {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+    min-width: 0;
+    padding: 0;
+  }
+
+  .work-overview .stat .counter,
+  .work-overview .stat .counter.counter-text {
+    flex: none;
+    width: auto;
+    min-width: 0;
+    max-width: 100%;
+    margin: 0;
+    font-size: clamp(22px, 7vw, 28px);
+    line-height: 1.2;
+    letter-spacing: -1px;
+    white-space: normal;
+    overflow-wrap: normal;
+  }
+
+  .work-overview .stat p {
+    flex: none;
+    line-height: 1.45;
+  }
+
+  /* ---------- Websites page: leave room for the browser bar ---------- */
+  .parallax-slider-wrapper {
+    height: 100svh;
+  }
+
+  /* ---------- Video page ---------- */
+  .team-style1 .reel-card {
+    margin-top: 24px !important;
+  }
+
+  /* ---------- Footer ---------- */
+  .footer-style1 .fo-box-left,
+  .footer-style1 .fo-box-right {
+    min-height: 0;
+    height: auto;
+    padding: 28px 22px;
+  }
+
+  .footer-style1 .fo-box-right {
+    flex-direction: column;
+    gap: 32px;
+  }
+
+  .footer-style1 .footer-wordmark {
+    font-size: clamp(48px, 16.5vw, 68px);
+    margin-top: 10px;
+    margin-bottom: 14px !important;
+  }
+
+  .footer-style1 .fo-box-left p br {
+    display: none;
+  }
+
+  .footer-style1 .fo-box-left .tags {
+    margin-top: 18px;
+    text-align: left !important;
+  }
+
+  .footer-style1 .fo-box-left .tags a {
+    display: inline-block;
+    padding: 10px 18px;
+  }
+}

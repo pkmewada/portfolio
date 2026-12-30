@@ -172,6 +172,11 @@ $(function () {
         $(".navbar .navbar-collapse").toggleClass("show");
     });
 
+    // Close the phone menu after a link is tapped
+    $(".navbar").on("click", ".nav-link", function () {
+        $(".navbar .navbar-collapse").removeClass("show");
+    });
+
     wind.on("scroll", function () {
 
         var bodyScroll = wind.scrollTop(),
@@ -403,7 +408,7 @@ $(function () {
     breakpoints: {
         0: {
             slidesPerView: 1,
-            spaceBetween: 15,
+            spaceBetween: 30, // same as the generic .swiper-container slider below, which also runs here
         },
         768: {
             slidesPerView: 1.5,
@@ -753,8 +758,9 @@ $(function () {
 
                     ScrollTrigger.create({
                         trigger: card,
-                        // Freezes each card exactly when its top hits 160px from the screen viewport top
-                        start: "top 160px",
+                        // Freezes below the navbar; a card taller than the screen freezes only
+                        // once its bottom is visible, so nothing gets covered before it is seen
+                        start: () => "top " + Math.min(90, window.innerHeight - card.offsetHeight - 20) + "px",
                         // Keeps it pinned until the final card reaches the same height marker
                         end: () => "+=" + (lastCard.offsetTop - card.offsetTop),
                         pin: true,
@@ -837,8 +843,9 @@ $(function () {
 
                     ScrollTrigger.create({
                         trigger: card,
-                        // Freezes each card exactly when its top hits 160px from the screen viewport top
-                        start: "top 160px",
+                        // Freezes below the navbar; a card taller than the screen freezes only
+                        // once its bottom is visible, so nothing gets covered before it is seen
+                        start: () => "top " + Math.min(90, window.innerHeight - card.offsetHeight - 20) + "px",
                         // Keeps it pinned until the final card reaches the same height marker
                         end: () => "+=" + (lastCard.offsetTop - card.offsetTop),
                         pin: true,
