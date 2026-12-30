@@ -132,7 +132,7 @@
 
                                 <div class="stackCard mb-20px">
                                     <div class="item fit-img h-600px border-radius-30px o-hidden position-relative">
-                                        <img src="assets/images/1.jpg" alt="Kids Fashion Brand - ad campaign results">
+                                        <div class="shot"><img src="assets/images/1.jpg" alt="Kids Fashion Brand - ad campaign results"></div>
                                         <div class="tags">
                                             <span>Meta Ads · Sales</span>
                                         </div>
@@ -145,7 +145,7 @@
 
                                 <div class="stackCard mb-20px">
                                     <div class="item fit-img h-600px border-radius-30px o-hidden position-relative">
-                                        <img class="bg-navy" src="assets/images/2.jpg" alt="Real Estate Project - ad campaign results">
+                                        <div class="shot"><img src="assets/images/2.jpg" alt="Real Estate Project - ad campaign results"></div>
                                         <div class="tags">
                                             <span>Lead Generation</span>
                                         </div>
@@ -158,7 +158,7 @@
 
                                 <div class="stackCard mb-20px">
                                     <div class="item fit-img h-600px border-radius-30px o-hidden position-relative">
-                                        <img src="assets/images/3.jpg" alt="Winter Collection Launch - ad campaign results">
+                                        <div class="shot"><img src="assets/images/3.jpg" alt="Winter Collection Launch - ad campaign results"></div>
                                         <div class="tags">
                                             <span>E-commerce Sales</span>
                                         </div>
@@ -171,7 +171,7 @@
 
                                 <div class="stackCard mb-20px">
                                     <div class="item fit-img h-600px border-radius-30px o-hidden position-relative">
-                                        <img class="bg-navy" src="assets/images/4.jpg" alt="Gym Memberships, Indore - ad campaign results">
+                                        <div class="shot"><img src="assets/images/4.jpg" alt="Gym Memberships, Indore - ad campaign results"></div>
                                         <div class="tags">
                                             <span>Local Lead Gen</span>
                                         </div>
@@ -184,7 +184,7 @@
 
                                 <div class="stackCard">
                                     <div class="item fit-img h-600px border-radius-30px o-hidden position-relative">
-                                        <img src="assets/images/5.jpg" alt="Distributor &amp; Wholesale Network - ad campaign results">
+                                        <div class="shot"><img src="assets/images/5.jpg" alt="Distributor &amp; Wholesale Network - ad campaign results"></div>
                                         <div class="tags">
                                             <span>B2B Lead Gen</span>
                                         </div>
