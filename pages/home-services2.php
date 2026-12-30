@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 
@@ -124,78 +123,78 @@
 
 
                 <!-- ==================== Start Works ==================== -->
- <section id="portfolio" class="portfolio-style3">
-    <!-- ==================== Works ==================== -->
+                <section id="portfolio" class="portfolio-style3">
+                    <!-- ==================== Works ==================== -->
 
-    <div class="container">
-        <div class="cardStacking">
-            <div class="cardStacking__cards">
+                    <div class="container">
+                        <div class="cardStacking">
+                            <div class="cardStacking__cards">
 
-                <div class="stackCard mb-20px">
-                    <div class="item fit-img h-600px border-radius-30px o-hidden position-relative">
-                        <img src="assets/images/works-2-1.webp" alt="">
-                        <div class="tags">
-                            <span>Branding</span>
-                        </div>
-                        <div class="text w-100 text-align-center">
-                            <h2><a href="project-details.html">Gary Neville's</a></h2>
+                                <div class="stackCard mb-20px">
+                                    <div class="item fit-img h-600px border-radius-30px o-hidden position-relative">
+                                        <img src="assets/images/1.jpg" alt="">
+                                        <div class="tags">
+                                            <span>Branding</span>
+                                        </div>
+                                        <div class="text w-100 text-align-center">
+                                            <h2><a href="project-details.html">Gary Neville's</a></h2>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="stackCard mb-20px">
+                                    <div class="item fit-img h-600px border-radius-30px o-hidden position-relative">
+                                        <img src="assets/images/2.jpg" alt="">
+                                        <div class="tags">
+                                            <span>UI-UX</span>
+                                        </div>
+                                        <div class="text w-100 text-align-center">
+                                            <h2><a href="project-details.html">Visual Narratives</a></h2>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="stackCard mb-20px">
+                                    <div class="item fit-img h-600px border-radius-30px o-hidden position-relative">
+                                        <img src="assets/images/3.jpg" alt="">
+                                        <div class="tags">
+                                            <span>Development</span>
+                                        </div>
+                                        <div class="text w-100 text-align-center">
+                                            <h2><a href="project-details.html">Consultancy Inspiring</a></h2>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="stackCard mb-20px">
+                                    <div class="item fit-img h-600px border-radius-30px o-hidden position-relative">
+                                        <img src="assets/images/4.jpg" alt="">
+                                        <div class="tags">
+                                            <span>Marketing</span>
+                                        </div>
+                                        <div class="text w-100 text-align-center">
+                                            <h2><a href="project-details.html">Furniture Designed</a></h2>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="stackCard">
+                                    <div class="item fit-img h-600px border-radius-30px o-hidden position-relative">
+                                        <img src="assets/images/5.jpg" alt="">
+                                        <div class="tags">
+                                            <span>Marketing</span>
+                                        </div>
+                                        <div class="text w-100 text-align-center">
+                                            <h2><a href="project-details.html">Furniture Designed</a></h2>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
                         </div>
                     </div>
-                </div>
 
-                <div class="stackCard mb-20px">
-                    <div class="item fit-img h-600px border-radius-30px o-hidden position-relative">
-                        <img src="assets/images/works-2-11.webp" alt="">
-                        <div class="tags">
-                            <span>UI-UX</span>
-                        </div>
-                        <div class="text w-100 text-align-center">
-                            <h2><a href="project-details.html">Visual Narratives</a></h2>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="stackCard mb-20px">
-                    <div class="item fit-img h-600px border-radius-30px o-hidden position-relative">
-                        <img src="assets/images/works-2-9.webp" alt="">
-                        <div class="tags">
-                            <span>Development</span>
-                        </div>
-                        <div class="text w-100 text-align-center">
-                            <h2><a href="project-details.html">Consultancy Inspiring</a></h2>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="stackCard mb-20px">
-                    <div class="item fit-img h-600px border-radius-30px o-hidden position-relative">
-                        <img src="assets/images/works-2-4.webp" alt="">
-                        <div class="tags">
-                            <span>Marketing</span>
-                        </div>
-                        <div class="text w-100 text-align-center">
-                            <h2><a href="project-details.html">Furniture Designed</a></h2>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="stackCard">
-                    <div class="item fit-img h-600px border-radius-30px o-hidden position-relative">
-                        <img src="assets/images/works-2-3.jpg" alt="">
-                        <div class="tags">
-                            <span>Marketing</span>
-                        </div>
-                        <div class="text w-100 text-align-center">
-                            <h2><a href="project-details.html">Furniture Designed</a></h2>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </div>
-
-</section>
+                </section>
 
                 <!-- ==================== End Works ==================== -->
 
@@ -203,7 +202,7 @@
 
                 <!-- ==================== Start Footer ==================== -->
 
-               <footer class="footer-style1 pb-50px">
+                <footer class="footer-style1 pb-50px">
                     <div class="container">
                         <div class="row sm-marg">
                             <div class="col-lg-8">
