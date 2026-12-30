@@ -159,10 +159,11 @@ Brand Section
 .brand-track {
 
   display: flex;
-  gap: 30px;
+  --brand-gap: 30px;
+  gap: var(--brand-gap);
   width: max-content;
 
-  animation: marquee 90s linear infinite;
+  animation: marquee 285s linear infinite;
 
 }
 
@@ -264,7 +265,7 @@ Animation
 
   100% {
 
-    transform: translateX(-50%);
+    transform: translateX(calc(-50% - var(--brand-gap) / 2));
 
   }
 
@@ -308,9 +309,9 @@ Responsive
 
   .brand-track {
 
-    gap: 15px;
+    --brand-gap: 15px;
 
-    animation-duration: 12s;
+    animation-duration: 38s;
 
   }
 
