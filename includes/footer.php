@@ -103,7 +103,9 @@
 <script src="<?php echo asset_url('assets/js/gsap.min.js'); ?>"></script>
 <script src="<?php echo asset_url('assets/js/ScrollTrigger.min.js'); ?>"></script>
 <script src="<?php echo asset_url('assets/js/ScrollSmoother.min.js'); ?>"></script>
+<?php if (empty($disableSmoother)): ?>
 <script src="<?php echo asset_url('assets/js/smoother-script.js'); ?>"></script>
+<?php endif; ?>
 <script src="<?php echo asset_url('assets/js/springer.min.js'); ?>"></script>
 <script src="<?php echo asset_url('assets/js/scripts.js'); ?>"></script>
 

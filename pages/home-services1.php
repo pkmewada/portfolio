@@ -29,7 +29,7 @@
      <link rel="stylesheet" href="<?php echo asset_url('assets/css/style.css'); ?>">
 </head>
 
-<body class="main-bg">
+<body class="main-bg parallax-slider-page">
 
     <!-- ==================== Loading ==================== -->
     <div class="loader-wrap">
@@ -92,6 +92,12 @@
 
     <!-- ==================== Start Header ==================== -->
 
+    <div>
+    <div>
+    <main>
+
+    <!-- Height is set in parallax-slider.js; the slider stays pinned while this scrolls -->
+    <div class="parallax-slider-track">
     <div class="parallax-slider-wrapper">
         <div class="parallax-sliders">
             <div class="parallax-slider-inner">
@@ -181,25 +187,9 @@
         </div>
     </div>
 
-    </main>
+    </div>
 
-
-    <!-- jQuery -->
-    <script src="assets/js/jquery-3.6.0.min.js"></script>
-    <script src="assets/js/jquery-migrate-3.4.0.min.js"></script>
-
-    <!-- plugins -->
-    <script src="assets/js/plugins.js"></script>
-
-    <script src="assets/js/gsap.min.js"></script>
-    <script src="assets/js/ScrollSmoother.min.js"></script>
-    <script src="assets/js/ScrollTrigger.min.js"></script>
     <script src="<?php echo asset_url('assets/js/parallax-slider.js'); ?>"></script>
-    <!-- custom scripts -->
-    <script src="assets/js/scripts.js"></script>
-    
-    
 
-</body>
-
-</html>
+    <?php $disableSmoother = true; // ScrollSmoother would break the pinned slider ?>
+    <?php include dirname(__DIR__) . '/includes/footer.php'; ?>
