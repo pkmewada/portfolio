@@ -1143,7 +1143,6 @@ $(function () {
 
 (function () {
     const link = document.querySelectorAll('.hover-this');
-    const cursor = document.querySelector('.cursor');
     const animateit = function (e) {
         const hoverAnim = this.querySelector('.hover-anim');
         const { offsetX: x, offsetY: y } = e,
@@ -1154,22 +1153,8 @@ $(function () {
         hoverAnim.style.transform = `translate(${xMove}px, ${yMove}px)`;
         if (e.type === 'mouseleave') hoverAnim.style.transform = '';
     };
-    const editCursor = e => {
-        const { clientX: x, clientY: y } = e;
-        cursor.style.left = x + 'px';
-        cursor.style.top = y + 'px';
-    };
     link.forEach(b => b.addEventListener('mousemove', animateit));
     link.forEach(b => b.addEventListener('mouseleave', animateit));
-    window.addEventListener('mousemove', editCursor);
-
-    $("a, .cursor-pointer").hover(
-        function () {
-            $(".cursor").addClass("cursor-active");
-        }, function () {
-            $(".cursor").removeClass("cursor-active");
-        }
-    );
 
 
     /* =============================================================================
