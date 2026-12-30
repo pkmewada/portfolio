@@ -11049,33 +11049,38 @@ body.light .theme-icon .moon {
 -----------------------------------------------------------------*/
 .footer-style1 .footer-wordmark {
   display: inline-flex;
-  gap: 0.04em;
-  font-family: "Arial Black", "Arial", sans-serif;
-  font-size: clamp(64px, 7vw, 112px);
-  font-weight: 900;
-  line-height: 1.2;
-  letter-spacing: -0.04em;
-  color: inherit;
-  perspective: 700px;
+  font-family: "Outfit", "Funnel Display", sans-serif;
+  font-size: clamp(64px, 8vw, 124px);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: 0.01em;
 }
 
+/* Each letter carries a soft light band that passes from M to S */
 .footer-style1 .footer-wordmark span {
+  --base: #ffffff;
+  --shine: #8f9aa3;
   display: inline-block;
-  transform-origin: center;
-  animation: footer-letter-flip 2.6s ease-in-out infinite;
+  color: var(--base);
+  background: linear-gradient(110deg, var(--base) 42%, var(--shine) 50%, var(--base) 58%) 100% 0 / 300% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: footer-wordmark-shine 6s ease-in-out infinite;
 }
 
 .footer-style1 .footer-wordmark span:nth-child(2) {
-  color: #00d8e4;
-  animation-delay: 0.15s;
+  --base: #00d8e4;
+  --shine: #c9fcff;
+  animation-delay: 0.12s;
 }
-.footer-style1 .footer-wordmark span:nth-child(3) { animation-delay: 0.3s; }
-.footer-style1 .footer-wordmark span:nth-child(4) { animation-delay: 0.45s; }
-.footer-style1 .footer-wordmark span:nth-child(5) { animation-delay: 0.6s; }
+.footer-style1 .footer-wordmark span:nth-child(3) { animation-delay: 0.24s; }
+.footer-style1 .footer-wordmark span:nth-child(4) { animation-delay: 0.36s; }
+.footer-style1 .footer-wordmark span:nth-child(5) { animation-delay: 0.48s; }
 
-@keyframes footer-letter-flip {
-  0% { transform: rotateX(0deg); }
-  38.46%, 100% { transform: rotateX(360deg); }
+@keyframes footer-wordmark-shine {
+  0% { background-position: 100% 0; }
+  25%, 100% { background-position: 0% 0; }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -15441,8 +15446,17 @@ body.light footer .main-color {
     display: none; /* image file is missing */
   }
 
+  .intro-style3 .box-bgimg1:after {
+    left: -60px;
+    bottom: 88px; /* stays above the "Facts & Numbers" button */
+    width: 66%;
+    height: 50%;
+    background-position: left bottom;
+  }
+
   /* Text on top, robot hand below it, so they never overlap */
   .intro-style3 .box-bgimg {
+    height: 460px !important;
     padding: 28px;
   }
 
@@ -15456,8 +15470,8 @@ body.light footer .main-color {
   .intro-style3 .box-bgimg:after {
     top: auto;
     bottom: 0;
-    width: 50%;
-    height: 48%;
+    width: min(230px, 72%);
+    height: 230px;
     background-size: contain;
     background-repeat: no-repeat;
     background-position: right bottom;

@@ -1,5 +1,7 @@
 <?php require_once __DIR__ . '/asset-helpers.php'; ?>
 <!-- ==================== Footer ==================== -->
+<!-- Wordmark font: only the five letters are downloaded -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@700&amp;text=MQLUS&amp;display=swap">
 <footer class="footer-style1 pb-50px">
     <div class="container">
         <div class="row sm-marg">
