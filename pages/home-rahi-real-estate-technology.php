@@ -111,8 +111,8 @@ require_once dirname(__DIR__) . '/includes/asset-helpers.php';
                             </div>
 
                             <!-- 30% -->
-                            <div class="work-logo">
-                                <img src="assets/images/shape1.png" alt="">
+                            <div class="work-photo">
+                                <img src="assets/images/8.webp" alt="Home Rahi lead growth">
                             </div>
 
                         </div>

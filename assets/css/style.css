@@ -1096,6 +1096,36 @@ Responsive
 
 }
 
+/* Client photo beside the WORK OVERVIEW title */
+.work-overview .row-one {
+  grid-template-columns: auto minmax(0, 400px);
+  justify-content: space-between;
+  align-items: center;
+  column-gap: 40px;
+}
+
+.work-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 20px;
+}
+
+/* Let the photo use the empty space around the title, so the text below stays in place */
+@media (min-width: 992px) {
+  .work-photo {
+    margin: -50px 0;
+  }
+}
+
+@media (max-width: 576px) {
+  .work-overview .row-one {
+    align-items: stretch;
+    gap: 28px;
+  }
+}
+
 /*==============================
    Heading
 ==============================*/
